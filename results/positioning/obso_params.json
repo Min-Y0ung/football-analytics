@@ -1,0 +1,21 @@
+{
+ "passes_fit": 3462,
+ "passes_check": 1410,
+ "success_rate": 0.8107553366174056,
+ "s_hat": 0.14819470548612948,
+ "trans_sigma_hat": 16.035695348266977,
+ "alpha_hat": 0.4381261139013999,
+ "sigma_equiv_at_vmax5": 2.447859872300206,
+ "check_nll_control": {
+  "paper": 1.0327482840221145,
+  "fitted": 0.5658547110920028
+ },
+ "check_nll_transition": {
+  "paper": 6.760174799347411,
+  "fitted": 6.045283523104839
+ },
+ "check_control_accuracy": {
+  "paper": 0.6822695035460993
+ },
+ "check_control_auc": 0.7637706184899926
+}

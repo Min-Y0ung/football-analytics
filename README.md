@@ -1,145 +1,179 @@
 # football-analytics
 
-**Spatio-temporal GNN trajectory prediction and space creation value for football tracking data**
+**Off-ball defending from tracking data: press quality and defensive positioning**
 
-> 시공간 그래프 신경망(ST-GNN)으로 축구 선수 22명의 궤적을 예측하고, 오프더볼 움직임이 만든 공간의 가치를 정량화하는 연구 (고려대학교 세종캠퍼스 S-CURT 2026-2)
+> 트래킹 데이터로 공을 갖지 않은 수비수의 기여를 평가하는 연구 (고려대학교 세종캠퍼스 S-CURT 2026-2). exPress의 압박 탈환 모델(xP)과 Spearman(2018)의 OBSO를 바탕으로, **압박의 질**과 **수비 위치 선정**을 선수별 점수 두 개로 따로 매긴다.
 
 ## 한국어 개요
 
 ### 왜 이 연구를 하는가
 
-축구에서 결정적인 기회는 공을 가진 선수 혼자 만들지 않는다. 한 선수가 수비수를 끌고 측면으로 빠지면서 동료에게 슈팅 공간을 열어주는 장면처럼, 득점이나 어시스트 기록에는 남지 않지만 기회를 만든 움직임이 경기마다 반복된다. 토마스 뮐러가 스스로를 '공간 해석자(Raumdeuter)'라 부르고, 피르미누가 최전방에서 내려오며 동료의 침투 공간을 열어준 역할이 높이 평가받은 것도 같은 맥락이다.
+수비 기록은 대부분 공에 닿은 순간만 남는다. 태클, 가로채기, 압박 횟수 같은 기록이다. 하지만 압박이 성공하는 데는 압박하는 선수 옆에서 패스 길을 막고 있던 동료가 똑같이 중요하다. 상대가 우리 진영으로 올라왔을 때 실점 위험을 줄이는 것도 결국 공이 오기 전에 서 있는 위치다. 이런 기여는 기록에 남지 않는다.
 
-현대 축구에서는 수비 조직과 압박 전술이 발전하면서 1대1 돌파만으로 기회를 만들기가 점점 어려워지고 있다. 야말, 올리세, 비니시우스처럼 압도적인 드리블러는 여전히 가장 높은 평가를 받지만, 모든 선수에게 그런 능력을 기대할 수는 없다. 그만큼 공 없이 움직여 공간을 만들고 그 기회를 살리는 능력이 선수 평가에서 더 중요해지고 있다.
+exPress는 StatsBomb 360 데이터로 "압박 후 5초 안에 공을 되찾을 확률(xP)"을 예측해 압박을 평가했다. 이 연구는 그 모델을 트래킹 데이터로 옮겨, 압박 선수가 아닌 **동료 수비수의 위치**가 탈환 확률을 얼마나 바꿨는지 계산한다. 같은 반사실 방법을 수비용으로 뒤집은 OBSO에 적용해, 상대 공격 전체에서 수비수의 위치가 실점 위험을 얼마나 줄였는지도 계산한다.
 
-그러나 기존 지표는 대부분 슈팅, 패스, 드리블처럼 공을 가진 순간의 행동만 기록하므로 오프더볼 움직임의 가치를 담지 못한다. 본 연구는 선수 22명의 트래킹 데이터를 시공간 그래프로 표현해 선수의 '평범한' 움직임을 예측하는 모델을 만들고(RQ1), 실제 움직임을 이 예측으로 바꿔 넣는 가상 전술 시뮬레이션으로 그 선수가 만들어낸 공간의 가치를 정량화한다(RQ2).
+### 두 점수
 
-### 연구 질문
-
-- **RQ1 궤적 예측**: 과거 4초 동안의 선수 22명과 공의 좌표로 다음 2초의 위치를 예측한다. 선수 간 상호작용을 그래프(GCN + TCN)로 모델링하면 선수를 각각 따로 예측하는 모델보다 나은지 평균 변위 오차(ADE)와 최종 변위 오차(FDE)로 비교한다.
-- **RQ2 공간 창출 가치**: 한 선수의 실제 궤적을 RQ1 모델이 예측한 평범한 궤적으로 바꿔 넣고, Pitch Control(어느 팀이 각 지점을 먼저 차지하는가)과 위치 가치(그 지점이 얼마나 위협적인가)의 곱이 얼마나 달라지는지 계산한다. 그 차이가 그 선수가 만든 공간의 가치이다.
-
-RQ1의 예측 모델이 RQ2에서 "평범한 선수라면 이렇게 움직였을 것"이라는 비교 기준이 된다.
-
-### 데이터와 파이프라인
-
-Metrica Sports 공개 데이터 3경기(25Hz 트래킹 + 이벤트)를 사용한다. 좌표를 경기장 중앙 원점의 미터 단위로 바꾸고, 홈 팀이 항상 +x 방향으로 공격하도록 통일하며, 순간이동 오류를 제거한 뒤 10Hz로 재표본화해 SQLite DB에 적재한다. 이를 6초 조각(입력 4초 + 정답 2초, 23노드) 약 8,300개로 자르고, 한 경기를 통째로 시험용으로 빼는 경기 단위 교차검증(leave-one-match-out)으로 평가한다. 데이터는 선수와 팀이 익명이므로, 실명 선수 평가는 향후 다른 데이터로 확장할 과제이다.
-
-### 지금까지의 결과 (RQ1)
-
-시드 3개 평균 기준으로 같은 GCN-TCN에서 선수끼리 연결하면 2초 뒤 위치 오차(FDE)가 1.37m에서 1.28m로 줄었고, 시드 3개 × 경기 3개의 9개 조합 모두에서 그랬다. 선수 간 상호작용이 예측에 도움이 된다는 뜻이다. 완전 연결 GCN-TCN은 선수별 LSTM과 비슷한 성능을 파라미터 1/4로 낸다. 자세한 표는 아래 [Results](#results-so-far-rq1-2-s-horizon-players-only-leave-one-match-out)에 있다.
-
-### 다음 단계
-
-1. 패스 가능성 엣지로 그래프 구성, GCN-TCN 확장
-2. Pitch Control(Spearman, 2018)과 위치 가치 그리드 구현
-3. 가상 전술 시뮬레이션으로 공간 창출 가치 계산과 사례 분석
-
-## Research questions
-
-| | Question | Metric |
+| | 압박의 질 | 수비 위치 선정 |
 |---|---|---|
-| **RQ1** | Given 4 s of all 22 players + ball, how well can we predict the next 2 s? Does modelling player interactions as a graph (GCN + TCN) beat per-player baselines? | ADE / FDE (m) |
-| **RQ2** | How much space did a player's off-ball run create? Replace their real trajectory with the model's "typical" prediction (a virtual tactical simulation) and measure the change in pitch control weighted by location value. | Space Creation Value |
+| 질문 | 압박 순간, 이 선수의 위치가 탈환 확률을 높였나? | 상대가 공을 가진 동안, 이 선수의 위치가 실점 위험을 줄였나? |
+| 장면 | 우리 팀 압박 30,902건 (트래킹 규칙으로 감지) | 상대 공격 전체, 1초마다 21.6만 장면 |
+| 가치 모델 | xP: 5초 안 탈환 확률 (exPress 피처 + 6초 맥락) | 수비 OBSO: 공이 갈 곳 × 상대가 먼저 잡을 확률 × 그 지점의 xG |
+| 기여 | xP(실제) − xP(이 선수를 고스트 위치로 옮긴 경우), × 구역 가치(골 단위) | 위험도(고스트) − 위험도(실제), 섀플리 값 |
+| 결과물 | 10점 평점 하나 | 10점 평점 하나 |
 
-The RQ1 model doubles as the counterfactual baseline for RQ2.
+- **고스트**는 "그 팀의 대형과 공 위치가 주어졌을 때 그 역할의 선수가 평소 서는 위치"이다. 경기마다 선수별로 `팀 중심 + a + B·공 위치`를 최소제곱으로 맞춘다. 실제 위치와 고스트의 차이가 위치 선정의 효과이다.
+- 두 점수는 **가중치로 합치지 않는다.** 서로 다른 능력이고, 선수 단위 상관도 0.16으로 낮다.
+- 두 점수 모두 같은 라인(수비/미드/공격) · 같은 구역의 평균을 뺀다. 자기 박스 앞에서 오래 수비한 팀의 수비수가 유리해지는 편향을 없애기 위해서다.
 
-## Pipeline
+### 데이터
+
+데이터마다 한 가지 역할만 맡는다. 데이터는 저장소에 넣지 않는다(각 라이선스 참고).
+
+| 데이터 | 형태 | 역할 |
+|---|---|---|
+| StatsBomb 360: Euro 2020·2024, Leverkusen 23/24 | 이벤트 + 프리즈 프레임 | xP 학습 (36,259건) |
+| StatsBomb 360: 월드컵 2022 | 이벤트 + 프리즈 프레임 | xP 시험 (14,504건, exPress와 같은 시험셋). 분석가가 태깅한 압박 1.2만 건은 PFF 트래킹 위에 올려 xP를 트래킹에서도 시험 |
+| PFF FC 월드컵 2022 공개 데이터 64경기 | 방송 기반 트래킹(5 Hz로 사용) + 이벤트 | 두 점수를 실제로 매기는 데이터. 슈팅 xG와 구역 가치도 여기서 맞춤 |
+| DFL 공개 데이터 7경기 (Bassek et al. 2025) | 22명 전원 실측 트래킹 | OBSO 파라미터 검토 |
+| PFF 분석가 등급 | 플레이별 −2 ~ +2 | **사용 안 함.** 패스·슈팅까지 합친 경기 전체 평가라 이 연구의 목적과 맞지 않는다 |
+
+PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치는 PFF의 추정값이다(한 경기 확인 기준 약 69%). 추정 위치를 빼면 오히려 신뢰도가 떨어져(0.49 → 0.41) 그대로 쓴다.
+
+### 파이프라인
 
 ```
-Metrica raw (25 Hz, normalized)  ->  metres, centre origin, y up
-  -> home always attacks +x  ->  glitch removal (> 12 m/s)  ->  (optional smoothing, off)
-  -> uniform 10 Hz resampling  ->  velocities
-  -> SQLite (matches / players / frames / positions / events)
-  -> 6 s windows (4 s in, 2 s out), 23 nodes (11 + 11 + ball)  ->  models
+StatsBomb 360 ─► 01 압박 이벤트 ─► 02 6초 맥락 ─────────────┐
+                                                           ▼
+PFF 64경기 ─► 03 규칙 압박 감지 ──────────────────► 06 xP 학습 ─► 07 압박 점수 ─┐
+       └────► 04 StatsBomb↔PFF 시간 맞추기 ─► 05 분석가 압박 (xP 트래킹 시험) ┘       │
+DFL 7경기 ─► 08 OBSO 파라미터 검토                                                 ├─► 10 평가 ─► 11 평점
+PFF 64경기 ─► 09 수비 OBSO (상대 공격 전체, 섀플리) ─────────────────────────────┘       └─► 12 팀 단위 검증
 ```
 
-## Quick start
+| 단계 | 스크립트 | 하는 일 | 출력 |
+|---|---|---|---|
+| 1 | `01_statsbomb_presses.py` | 360 압박 이벤트와 exPress 라벨(5초 안 탈환) | `data/sb360_pressures.pkl` |
+| 2 | `02_since_loss.py` | 압박 팀이 마지막으로 공을 만진 뒤 지난 시간(펩의 6초 규칙) | `data/sb360_since.pkl` |
+| 3 | `03_pff_presses.py` | 트래킹 규칙으로 압박 감지: 4.6 m 안으로 다가서는 순간 | `results/presses/` |
+| 4 | `04_sync_statsbomb_pff.py` | StatsBomb 시계를 PFF 영상 시간에 맞추고, 압박 선수를 이름으로 연결 | `data/sb_presses_on_pff.pkl` |
+| 5 | `05_statsbomb_presses_on_pff.py` | 분석가 압박을 트래킹 프레임에 고정(±1초, 5 m 이내) | `results/xp/presses_sb.pkl` |
+| 6 | `06_train_xp.py` | xP 4종 × 시드 3개 학습, 360과 PFF에서 시험, DeLong 검정 | `results/xp/` |
+| 7 | `07_press_score.py` | 압박 점수: 고스트 반사실 기여 × 구역 가치 | `results/press/` |
+| 8 | `08_fit_obso.py` | DFL 패스로 OBSO 파라미터를 맞춰 논문 값과 비교 | `results/positioning/obso_params.json` |
+| 9 | `09_positioning_score.py` | 수비 위치 점수: 상대 공격 1초마다 OBSO, 한 명씩·섀플리 기여 | `results/positioning/paper/` |
+| 10 | `10_evaluate.py` | 경기 간 신뢰도, 섀플리 vs 한 명씩, 위험도의 슈팅 예측 | `results/eval.json` |
+| 11 | `11_ratings.py` | 경험적 베이즈 축소 후 10점 평점 두 개 | `results/ratings/` |
+| 12 | `12_team_validation.py` | 팀 점수가 다른 경기의 허용 xG를 예측하는지 | `results/team_validation.json` |
+
+### 결과
+
+**xP (5초 안 탈환 확률), AUC, 시드 3개 평균**
+
+| 모델 | 360 월드컵 (14,504) | PFF 트래킹 위 분석가 압박 (12,037) |
+|---|---|---|
+| base (exPress 피처, 현재 장면만) | 0.595 | 0.609 |
+| + 6초 맥락 (`base_t`) | 0.601 | 0.614 |
+| + 패스길 (`lanes_soft`) | 0.609 | 0.618 |
+| + 패스길 + 6초 (`lanes_soft_t`) | **0.614** | **0.623** |
+
+- exPress 논문은 직전 행동 3개까지 쓴 XGBoost로 0.607이다. 이 연구는 트래킹으로 옮길 수 있도록 현재 장면만 쓴다.
+- 6초 맥락의 이득은 작지만 일관된다: +0.005~0.006, DeLong p = 1e-4 (360), 6e-4 (PFF).
+- 압박 점수에는 `base_t`를 쓴다. 패스길 모델은 예측은 더 잘하지만, 선수 한 명을 옮겼을 때의 반응이 장면마다 흔들려 기여의 신뢰도가 낮았다(0.17 vs 0.35).
+
+**두 점수**
+
+| | 압박의 질 | 수비 위치 선정 |
+|---|---|---|
+| 경기 간 신뢰도 (Spearman-Brown, 4경기 이상 선수) | 0.35 | **0.53** (한 명씩 0.39, 섀플리 우위 +0.14 [0.06, 0.22], 200/200 분할) |
+| 가치 모델의 예측력 | xP AUC 0.614 | 위험도 → 10초 안 상대 슈팅 AUC **0.81** (구역 안 0.55–0.68) |
+| 팀 단위 외부 검증 (다른 경기 허용 xG와의 ρ) | −0.07, 관계 없음 | 위험도 +0.31 [0.10, 0.46]; 선수 점수 합 −0.15 [−0.30, 0.03] |
+| 평가 선수 (180분 이상) | 317명 | 314명 |
+
+구역 가치(압박 성공 − 실패 후 15초 순 xG, 골 단위)는 U자 모양이다. 양쪽 박스 근처가 가장 크다(0.011, 0.016), 중원은 0.006–0.008.
+
+**팀 단위 외부 검증.** 한 팀의 한 경기를 빼고, 그 팀의 다른 경기 평균으로 빠진 경기의 허용 xG를 예측했다(128 팀-경기).
+- OBSO 위험도는 과거 허용 xG(0.24)보다 잘 맞히고, 그걸 통제해도 +0.20 [0.07, 0.34]이 남는다. 수비 OBSO가 실제 결과와 연결된다는 근거다.
+- 선수 점수를 팀으로 합친 값은 방향은 맞지만 유의하지 않다. 고스트가 "그 팀 대형 안의 평범한 위치"라서 팀 전체의 수비 수준은 고스트에 흡수되고, 점수는 팀 안에서의 배치 차이만 잰다.
+
+**평점 상위 5명** (평균 6.8, 표준편차 0.6은 임시 척도)
+
+| 압박의 질 | 수비 위치 선정 |
+|---|---|
+| Tyler Adams (USA) 8.5 | Kaoru Mitoma (JPN, FWD) 8.8 |
+| Pedri (ESP) 8.4 | Joe Rodon (WAL) 8.6 |
+| Aurélien Tchouaméni (FRA) 8.1 | Antonio Rüdiger (GER) 8.4 |
+| Nikola Milenković (SRB) 8.1 | Jorge Sánchez (MEX) 8.3 |
+| Sergio Busquets (ESP) 7.9 | Kyle Walker (ENG) 8.2 |
+
+### 설계 결정과 근거
+
+- **압박은 양이 아니라 질로 본다.** 압박 횟수는 신뢰도가 0.92로 높지만 많이 뛴 것만 잰다. 점수는 압박 장면당 평균 기여다.
+- **섀플리 기여.** 한 명씩 옮기면 두 수비수가 같은 공간을 나눠 막을 때 둘 다 기여가 0이 된다. 무작위 순서 16개로 섀플리 값을 근사했고, 신뢰도가 0.39에서 0.53으로 올랐다.
+- **OBSO는 상대 공격 전체에 적용한다.** 압박 순간만 쓰면 내려앉은 수비를 평가하지 못한다. 신뢰도는 비슷하고(0.54 → 0.53), 슈팅 예측은 0.79에서 0.81로 올랐다.
+- **OBSO 파라미터는 논문 값을 유지한다.** DFL 패스로 맞춘 값은 공을 누가 잡는지는 더 잘 맞혔지만(검증 NLL 1.03 → 0.57), 실제 상대 슈팅 예측은 논문 값이 조금 나았다(0.811 vs 0.806). 목적이 실점 위험이라 슈팅 예측으로 골랐다.
+- **6초 맥락은 피처로만 넣는다.** 라벨은 exPress와 같은 5초 안 탈환이고, 6초 규칙은 압박 직전 상황(공을 잃은 지 얼마나 됐나)을 설명하는 입력이다.
+- **선택은 내부 기준으로만 했다.** 경기 간 신뢰도, xP AUC, 위험도의 슈팅 AUC다. PFF 분석가 등급은 경기 전체 평가라 기준에서 뺐다.
+
+### 한계
+
+- 압박 점수의 신뢰도(0.35)는 아직 낮고, 팀 실점 위험과의 연결도 보이지 않는다. 개별 선수를 단정하기엔 약하다.
+- PFF 트래킹 위치의 상당 부분이 화면 밖 추정값이다.
+- 평점 척도(6.8 / 0.6)는 임시값이다.
+- 수비 위치 1위가 공격수(미토마)인 것처럼 의외의 결과는 장면을 직접 확인해야 한다.
+- 월드컵 한 대회라 선수당 경기 수가 3–7경기로 적다.
+
+### 저장소 구성
+
+```
+src/opress/      라이브러리: 데이터 로더(pff, dfl, sb360), 압박 감지(press), 피처(features, context),
+                 xP 모델(model), 고스트(ghosts, marking), 수비 OBSO(obso), 구역·xG(zones), 점수(scores)
+scripts/         01–12 파이프라인 단계
+tests/           합성 데이터 테스트 (다운로드 없이 실행)
+results/         요약 결과 (json, 평점 csv). 중간 산출물(pkl)은 버전 관리하지 않음
+trajectory/      1단계(중간보고까지): Metrica 데이터, ST-GNN(GCN + TCN) 궤적 예측
+```
+
+`trajectory/`는 중간보고까지의 1단계다. 22명 궤적을 그래프로 예측해 "평범한 움직임"을 만들고, 그걸로 공간 창출 가치를 재려는 계획이었다. 실명 선수가 있는 데이터로 옮기면서 주제를 압박과 수비 위치로 좁혔다. 1단계의 "평범한 움직임과 실제의 차이"라는 아이디어가 지금의 고스트로 이어졌다. ST-GNN 고스트도 시험했으나, 2초 뒤 위치를 예측하는 모델이라 실제 위치와 너무 가까워(중앙값 1.4 m) 위치 선정 대신 마지막 2초의 움직임을 재게 되어 최종 점수에는 쓰지 않았다.
+
+### 실행
 
 ```bash
-pip install -e '.[ml]'      # or: pip install -r requirements.txt  (drop [ml] for data only)
-bash scripts/download_metrica.sh          # 3 open matches -> data/metrica
-python scripts/build_db.py                # -> data/football.db (~170k frames, 3.8M positions)
-python scripts/run_baselines.py           # RQ1 baselines
-python scripts/train_baseline.py --model lstm         # per-player LSTM, leave-one-match-out (~25 min on Apple MPS)
-python scripts/train_baseline.py --model transformer  # per-player Transformer (~45 min)
-python scripts/train_baseline.py --model gcn_tcn --graph complete  # GCN-TCN; also knn / none (~25 min each)
-python scripts/plot_horizon.py                        # error vs horizon figure from runs/
-python scripts/summarize_seeds.py                      # mean ± std over seeds (runs/seeds/seed<k>/)
-pytest                                    # synthetic-data tests, no download needed
+pip install -e '.[dfl]'
+# 데이터 준비
+#   PFF FC 월드컵 2022 공개 데이터 -> data/pff/FIFA World Cup 2022/ (Metadata, Rosters, Event Data, Tracking Data, players.csv)
+#   StatsBomb open data, DFL(kloppy)은 스크립트가 내려받음
+python scripts/01_statsbomb_presses.py
+python scripts/02_since_loss.py
+python scripts/03_pff_presses.py
+python scripts/04_sync_statsbomb_pff.py
+python scripts/05_statsbomb_presses_on_pff.py
+python scripts/06_train_xp.py
+python scripts/07_press_score.py           # 맨마킹 고스트 DB를 처음 한 번 만든다
+python scripts/08_fit_obso.py
+python scripts/09_positioning_score.py     # 가장 오래 걸린다 (64경기 × 섀플리)
+python scripts/10_evaluate.py
+python scripts/11_ratings.py
+python scripts/12_team_validation.py
+pytest
 ```
 
-## Results so far (RQ1, 2 s horizon, players only, leave-one-match-out)
+XGBoost는 macOS에서 libomp 문제로 sklearn `HistGradientBoostingClassifier`로 대체했다. 결과는 시드 3개의 평균이다.
 
-ADE / FDE in metres per held-out match.
+### 참고 문헌
 
-| Model | Interactions | metrica_1 | metrica_2 | metrica_3 | **mean** |
-|---|---|---|---|---|---|
-| Stationary | - | 2.26 / 4.22 | 2.29 / 4.28 | 2.33 / 4.36 | 2.29 / 4.29 |
-| Constant velocity | - | 0.72 / 1.86 | 0.75 / 1.93 | 0.82 / 2.11 | 0.76 / 1.97 |
-| Per-player LSTM | no | 0.43 / 1.19 | 0.45 / 1.24 | 0.55 / 1.48 | **0.47** / 1.30 |
-| Per-player Transformer | no | 0.47 / 1.28 | 0.48 / 1.30 | 0.57 / 1.51 | 0.50 / 1.36 |
-| GCN-TCN, no edges | no | 0.46 / 1.26 | 0.48 / 1.32 | 0.58 / 1.52 | 0.51 / 1.37 |
-| GCN-TCN, kNN (k = 4) | yes | 0.44 / 1.21 | 0.46 / 1.24 | 0.56 / 1.47 | 0.49 / 1.31 |
-| GCN-TCN, complete | yes | 0.43 / 1.17 | 0.45 / 1.22 | 0.55 / 1.44 | 0.48 / **1.27** |
+- exPress: 압박 후 탈환 확률 모델 (MIT Sloan Sports Analytics Conference). 라벨 정의와 기본 피처, 시험셋을 따랐다.
+- W. Spearman (2018). Beyond Expected Goals. MIT Sloan Sports Analytics Conference. OBSO 구조와 pitch control, 파라미터.
+- Bassek et al. (2025). DFL 공개 트래킹·이벤트 데이터.
+- PFF FC FIFA World Cup 2022 공개 데이터, StatsBomb Open Data.
 
-Windows per match: 2,733 / 2,483 / 3,059. Learned models: `python scripts/train_baseline.py --model lstm|transformer|gcn_tcn [--graph none|knn|complete]`,
-up to 80 epochs with early stopping. The table above is seed 0.
+## English summary
 
-Mean ± std over seeds 0-2 (`--seed 1 --out-dir runs/seeds/seed1`, then `python scripts/summarize_seeds.py`):
+Two separate player scores for off-ball defending, computed on the 64 PFF FC World Cup 2022 tracking matches:
 
-| Model | ADE (m) | FDE (m) |
-|---|---|---|
-| Per-player LSTM | **0.474 ± 0.001** | 1.298 ± 0.003 |
-| GCN-TCN, no edges | 0.509 ± 0.003 | 1.374 ± 0.007 |
-| GCN-TCN, kNN (k = 4) | 0.491 ± 0.003 | 1.313 ± 0.007 |
-| GCN-TCN, complete | 0.482 ± 0.004 | **1.284 ± 0.010** |
+- **Press quality.** For each tracking-detected press, every off-ball teammate is moved to a *ghost* position (where a player in that role ordinarily stands given team shape and ball), and the drop in xP (probability of regaining the ball within 5 s, the exPress label) is the player's credit, weighted by the goal value of a regain in that zone. xP is a gradient-boosting model trained on StatsBomb 360 (Euro 2020/2024, Leverkusen 23/24), tested on the 360 World Cup 2022 set (AUC 0.601 for the model used, 0.614 best) and on 12,037 analyst-tagged presses placed on PFF tracking (0.623 best). A "6-second rule" context feature (time since the pressing team lost the ball) adds a small but significant +0.005 AUC.
+- **Defensive positioning.** Spearman's OBSO turned around: every second of the opponent's possession, danger = sum over the pitch of where the ball goes next × attacking pitch control × location xG. A defender's credit is his Shapley share of the danger increase when defenders are moved to their ghosts. Danger predicts an opponent shot within 10 s with AUC 0.81.
 
-- **Interactions help.** Edges lower the error of the same GCN-TCN (complete vs none: ADE -0.027 m, FDE -0.090 m),
-  far beyond the seed-to-seed spread (std <= 0.01 m), and in all 9 seed x held-out-match pairs. This is the RQ1 comparison.
-- Against the per-player LSTM, the complete-graph GCN-TCN is on par: LSTM is slightly better on ADE, GCN-TCN on FDE
-  (6 of 9 pairs), both within 0.02 m, with a quarter of the parameters (74k vs 287k).
-- Swapping recurrence for attention (LSTM -> Transformer) does not help on 4 s histories.
-- Smoothing is off: a centred 0.5 s moving average leaked future frames into the inputs and made the LSTM look better than it is (0.36 / 1.07 m).
+Both scores are adjusted by line × zone means and reported as two separate 10-point ratings (empirical-Bayes shrinkage); they are never combined. Cross-match reliability is 0.35 (press) and 0.53 (positioning; 0.39 with one-at-a-time credit). In a leave-one-match-out team check, a team's mean OBSO danger predicts the xG it concedes in another match (ρ 0.31, still 0.20 after controlling for past xG conceded); summed player credits point the right way but are not significant, because the ghost already absorbs the team's overall shape. PFF analyst grades are not used for validation: they grade the whole match, not pressing or positioning.
 
-![error vs horizon](docs/figures/fig3_horizon_error.png)
-
-## Data
-
-[Metrica Sports sample data](https://github.com/metrica-sports/sample-data): 3 anonymized matches with synchronized tracking (25 Hz) and events. Data are downloaded, not committed. Findings from the exploratory analysis are in [docs/data.md](docs/data.md).
-
-![snapshot](docs/figures/fig1_snapshot.png)
-
-## Layout
-
-```
-src/stfootball/
-  io/metrica.py   loaders for CSV (games 1-2) and FIFA EPTS (game 3, substitution-aware)
-  preprocess.py   metres, direction, glitch removal, smoothing, 10 Hz resampling, velocity
-  db.py           SQLite schema, loader, event-window queries
-  windows.py      fixed-size 23-node sliding windows
-  baselines.py    stationary, constant velocity
-  graphs.py       per-step adjacency: none / complete / kNN
-  models/         per-player LSTM and Transformer baselines, GCN-TCN
-  train.py        training loop, train/val split with overlap gap
-  metrics.py      ADE, FDE, error per horizon step
-scripts/          download, build_db, run_baselines, train_baseline, plot_horizon, summarize_seeds
-tests/            pipeline and model tests on synthetic data
-docs/             data notes and figures
-```
-
-## Roadmap
-
-- [x] Data loaders, cleaning, SQLite store, baselines
-- [x] Per-player LSTM baseline
-- [x] Transformer per-player baseline
-- [x] Graph construction (complete / kNN) + GCN-TCN in PyTorch Geometric
-- [x] Repeat GCN-TCN and LSTM over 3 seeds
-- [ ] Pass-availability edges, larger GCN-TCN
-- [ ] Pitch control (Spearman 2018) and location value
-- [ ] Virtual tactical simulation and Space Creation Value
-- [ ] Extension: graph Neural ODE for continuous-time trajectories
-
-## Acknowledgements
-
-Tracking and event data by [Metrica Sports](https://metrica-sports.com/). Advisor: 전진성 교수님 (Korea University Sejong).
+`trajectory/` holds the first phase of the project (ST-GNN trajectory prediction on Metrica data, reported at the midterm).

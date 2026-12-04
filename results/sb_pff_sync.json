@@ -1,0 +1,1303 @@
+{
+ "matches": 64,
+ "presses": 14194,
+ "presser_within_2m": 0.308228829082711,
+ "presser_within_5m": 0.8366211075102156,
+ "nearest_is_sb_presser_by_name": 0.6995209243342257,
+ "named_presser_found": 0.9475130336762012,
+ "best_shift_start": {
+  "count": 64.0,
+  "mean": -0.37,
+  "std": 0.41,
+  "min": -1.6,
+  "25%": -0.6,
+  "50%": -0.4,
+  "75%": -0.2,
+  "max": 1.2
+ },
+ "median_dist_interp_at_0": 3.62,
+ "median_dist_start_at_0": 3.05,
+ "median_dist_best": 2.75,
+ "per_match": {
+  "10502": {
+   "n": 215,
+   "pair_score": 1.0,
+   "names": [
+    "Netherlands",
+    "United States",
+    "Netherlands",
+    "United States"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.13,
+    "best_shift": -0.6,
+    "median_dist_best": 2.88
+   },
+   "start": {
+    "median_dist_at_0": 2.87,
+    "best_shift": 0.0,
+    "median_dist_best": 2.87
+   }
+  },
+  "10503": {
+   "n": 283,
+   "pair_score": 1.0,
+   "names": [
+    "Argentina",
+    "Australia",
+    "Argentina",
+    "Australia"
+   ],
+   "interp": {
+    "median_dist_at_0": 2.96,
+    "best_shift": -0.6,
+    "median_dist_best": 2.66
+   },
+   "start": {
+    "median_dist_at_0": 2.59,
+    "best_shift": 0.0,
+    "median_dist_best": 2.59
+   }
+  },
+  "10504": {
+   "n": 195,
+   "pair_score": 1.0,
+   "names": [
+    "France",
+    "Poland",
+    "France",
+    "Poland"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.7,
+    "best_shift": -0.4,
+    "median_dist_best": 3.21
+   },
+   "start": {
+    "median_dist_at_0": 3.13,
+    "best_shift": 0.0,
+    "median_dist_best": 3.13
+   }
+  },
+  "10505": {
+   "n": 201,
+   "pair_score": 1.0,
+   "names": [
+    "England",
+    "Senegal",
+    "England",
+    "Senegal"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.83,
+    "best_shift": -1.0,
+    "median_dist_best": 2.83
+   },
+   "start": {
+    "median_dist_at_0": 3.14,
+    "best_shift": -0.4,
+    "median_dist_best": 2.75
+   }
+  },
+  "10506": {
+   "n": 204,
+   "pair_score": 1.0,
+   "names": [
+    "Japan",
+    "Croatia",
+    "Japan",
+    "Croatia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.69,
+    "best_shift": -1.0,
+    "median_dist_best": 2.16
+   },
+   "start": {
+    "median_dist_at_0": 3.69,
+    "best_shift": -1.0,
+    "median_dist_best": 2.16
+   }
+  },
+  "10507": {
+   "n": 229,
+   "pair_score": 1.0,
+   "names": [
+    "Brazil",
+    "South Korea",
+    "Brazil",
+    "South Korea"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.53,
+    "best_shift": -0.8,
+    "median_dist_best": 3.02
+   },
+   "start": {
+    "median_dist_at_0": 3.03,
+    "best_shift": -0.4,
+    "median_dist_best": 3.0
+   }
+  },
+  "10508": {
+   "n": 234,
+   "pair_score": 1.0,
+   "names": [
+    "Morocco",
+    "Spain",
+    "Morocco",
+    "Spain"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.83,
+    "best_shift": -1.0,
+    "median_dist_best": 2.79
+   },
+   "start": {
+    "median_dist_at_0": 3.83,
+    "best_shift": -1.0,
+    "median_dist_best": 2.79
+   }
+  },
+  "10509": {
+   "n": 252,
+   "pair_score": 1.0,
+   "names": [
+    "Portugal",
+    "Switzerland",
+    "Portugal",
+    "Switzerland"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.33,
+    "best_shift": -0.4,
+    "median_dist_best": 2.71
+   },
+   "start": {
+    "median_dist_at_0": 2.65,
+    "best_shift": 0.0,
+    "median_dist_best": 2.65
+   }
+  },
+  "10510": {
+   "n": 222,
+   "pair_score": 1.0,
+   "names": [
+    "Croatia",
+    "Brazil",
+    "Croatia",
+    "Brazil"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.82,
+    "best_shift": -0.8,
+    "median_dist_best": 2.75
+   },
+   "start": {
+    "median_dist_at_0": 3.82,
+    "best_shift": -0.8,
+    "median_dist_best": 2.75
+   }
+  },
+  "10511": {
+   "n": 256,
+   "pair_score": 1.0,
+   "names": [
+    "Netherlands",
+    "Argentina",
+    "Netherlands",
+    "Argentina"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.34,
+    "best_shift": -0.6,
+    "median_dist_best": 2.97
+   },
+   "start": {
+    "median_dist_at_0": 3.34,
+    "best_shift": -0.6,
+    "median_dist_best": 2.97
+   }
+  },
+  "10512": {
+   "n": 212,
+   "pair_score": 1.0,
+   "names": [
+    "Morocco",
+    "Portugal",
+    "Morocco",
+    "Portugal"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.61,
+    "best_shift": -1.2,
+    "median_dist_best": 3.52
+   },
+   "start": {
+    "median_dist_at_0": 4.04,
+    "best_shift": -0.8,
+    "median_dist_best": 3.55
+   }
+  },
+  "10513": {
+   "n": 186,
+   "pair_score": 1.0,
+   "names": [
+    "England",
+    "France",
+    "England",
+    "France"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.65,
+    "best_shift": -0.8,
+    "median_dist_best": 2.84
+   },
+   "start": {
+    "median_dist_at_0": 3.08,
+    "best_shift": -0.4,
+    "median_dist_best": 2.69
+   }
+  },
+  "10514": {
+   "n": 243,
+   "pair_score": 1.0,
+   "names": [
+    "Argentina",
+    "Croatia",
+    "Argentina",
+    "Croatia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.41,
+    "best_shift": -0.6,
+    "median_dist_best": 2.79
+   },
+   "start": {
+    "median_dist_at_0": 2.72,
+    "best_shift": 0.0,
+    "median_dist_best": 2.72
+   }
+  },
+  "10515": {
+   "n": 265,
+   "pair_score": 1.0,
+   "names": [
+    "France",
+    "Morocco",
+    "France",
+    "Morocco"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.3,
+    "best_shift": -0.6,
+    "median_dist_best": 2.6
+   },
+   "start": {
+    "median_dist_at_0": 2.76,
+    "best_shift": -0.2,
+    "median_dist_best": 2.73
+   }
+  },
+  "10516": {
+   "n": 251,
+   "pair_score": 1.0,
+   "names": [
+    "Croatia",
+    "Morocco",
+    "Morocco",
+    "Croatia"
+   ],
+   "interp": {
+    "median_dist_at_0": 16.26,
+    "best_shift": 0.6,
+    "median_dist_best": 15.8
+   },
+   "start": {
+    "median_dist_at_0": 16.31,
+    "best_shift": 1.2,
+    "median_dist_best": 15.5
+   }
+  },
+  "10517": {
+   "n": 228,
+   "pair_score": 1.0,
+   "names": [
+    "Argentina",
+    "France",
+    "Argentina",
+    "France"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.11,
+    "best_shift": -1.6,
+    "median_dist_best": 2.78
+   },
+   "start": {
+    "median_dist_at_0": 4.11,
+    "best_shift": -1.6,
+    "median_dist_best": 2.78
+   }
+  },
+  "3812": {
+   "n": 194,
+   "pair_score": 1.0,
+   "names": [
+    "Senegal",
+    "Netherlands",
+    "Senegal",
+    "Netherlands"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.86,
+    "best_shift": -0.6,
+    "median_dist_best": 3.05
+   },
+   "start": {
+    "median_dist_at_0": 3.07,
+    "best_shift": -0.4,
+    "median_dist_best": 2.75
+   }
+  },
+  "3813": {
+   "n": 226,
+   "pair_score": 1.0,
+   "names": [
+    "England",
+    "Iran",
+    "England",
+    "Iran"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.38,
+    "best_shift": -0.8,
+    "median_dist_best": 2.79
+   },
+   "start": {
+    "median_dist_at_0": 2.94,
+    "best_shift": -0.4,
+    "median_dist_best": 2.59
+   }
+  },
+  "3814": {
+   "n": 221,
+   "pair_score": 1.0,
+   "names": [
+    "Qatar",
+    "Ecuador",
+    "Qatar",
+    "Ecuador"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.16,
+    "best_shift": -1.0,
+    "median_dist_best": 2.32
+   },
+   "start": {
+    "median_dist_at_0": 2.55,
+    "best_shift": -0.4,
+    "median_dist_best": 2.2
+   }
+  },
+  "3815": {
+   "n": 243,
+   "pair_score": 1.0,
+   "names": [
+    "United States",
+    "Wales",
+    "United States",
+    "Wales"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.85,
+    "best_shift": -1.4,
+    "median_dist_best": 2.79
+   },
+   "start": {
+    "median_dist_at_0": 3.32,
+    "best_shift": -0.8,
+    "median_dist_best": 2.55
+   }
+  },
+  "3816": {
+   "n": 211,
+   "pair_score": 1.0,
+   "names": [
+    "Argentina",
+    "Saudi Arabia",
+    "Argentina",
+    "Saudi Arabia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.28,
+    "best_shift": -1.0,
+    "median_dist_best": 2.4
+   },
+   "start": {
+    "median_dist_at_0": 2.79,
+    "best_shift": -0.4,
+    "median_dist_best": 2.26
+   }
+  },
+  "3817": {
+   "n": 208,
+   "pair_score": 1.0,
+   "names": [
+    "Denmark",
+    "Tunisia",
+    "Denmark",
+    "Tunisia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.62,
+    "best_shift": -0.8,
+    "median_dist_best": 3.16
+   },
+   "start": {
+    "median_dist_at_0": 3.19,
+    "best_shift": -0.4,
+    "median_dist_best": 3.07
+   }
+  },
+  "3818": {
+   "n": 208,
+   "pair_score": 1.0,
+   "names": [
+    "Mexico",
+    "Poland",
+    "Mexico",
+    "Poland"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.5,
+    "best_shift": -0.8,
+    "median_dist_best": 2.53
+   },
+   "start": {
+    "median_dist_at_0": 2.67,
+    "best_shift": -0.2,
+    "median_dist_best": 2.36
+   }
+  },
+  "3819": {
+   "n": 163,
+   "pair_score": 1.0,
+   "names": [
+    "France",
+    "Australia",
+    "France",
+    "Australia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.81,
+    "best_shift": -1.2,
+    "median_dist_best": 1.98
+   },
+   "start": {
+    "median_dist_at_0": 2.85,
+    "best_shift": -0.6,
+    "median_dist_best": 1.82
+   }
+  },
+  "3820": {
+   "n": 251,
+   "pair_score": 1.0,
+   "names": [
+    "Morocco",
+    "Croatia",
+    "Morocco",
+    "Croatia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.68,
+    "best_shift": -0.8,
+    "median_dist_best": 2.87
+   },
+   "start": {
+    "median_dist_at_0": 2.9,
+    "best_shift": -0.4,
+    "median_dist_best": 2.87
+   }
+  },
+  "3821": {
+   "n": 245,
+   "pair_score": 1.0,
+   "names": [
+    "Germany",
+    "Japan",
+    "Germany",
+    "Japan"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.51,
+    "best_shift": -0.8,
+    "median_dist_best": 2.47
+   },
+   "start": {
+    "median_dist_at_0": 2.86,
+    "best_shift": -0.4,
+    "median_dist_best": 2.44
+   }
+  },
+  "3822": {
+   "n": 196,
+   "pair_score": 1.0,
+   "names": [
+    "Spain",
+    "Costa Rica",
+    "Spain",
+    "Costa Rica"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.04,
+    "best_shift": -1.2,
+    "median_dist_best": 2.72
+   },
+   "start": {
+    "median_dist_at_0": 3.23,
+    "best_shift": -0.6,
+    "median_dist_best": 2.6
+   }
+  },
+  "3823": {
+   "n": 170,
+   "pair_score": 1.0,
+   "names": [
+    "Belgium",
+    "Canada",
+    "Belgium",
+    "Canada"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.72,
+    "best_shift": -0.6,
+    "median_dist_best": 3.51
+   },
+   "start": {
+    "median_dist_at_0": 3.04,
+    "best_shift": 0.2,
+    "median_dist_best": 3.03
+   }
+  },
+  "3824": {
+   "n": 257,
+   "pair_score": 1.0,
+   "names": [
+    "Switzerland",
+    "Cameroon",
+    "Switzerland",
+    "Cameroon"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.19,
+    "best_shift": -0.2,
+    "median_dist_best": 3.02
+   },
+   "start": {
+    "median_dist_at_0": 2.99,
+    "best_shift": 0.2,
+    "median_dist_best": 2.99
+   }
+  },
+  "3825": {
+   "n": 182,
+   "pair_score": 1.0,
+   "names": [
+    "Uruguay",
+    "South Korea",
+    "Uruguay",
+    "South Korea"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.64,
+    "best_shift": -0.8,
+    "median_dist_best": 2.46
+   },
+   "start": {
+    "median_dist_at_0": 3.01,
+    "best_shift": -0.4,
+    "median_dist_best": 2.44
+   }
+  },
+  "3826": {
+   "n": 216,
+   "pair_score": 1.0,
+   "names": [
+    "Portugal",
+    "Ghana",
+    "Portugal",
+    "Ghana"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.62,
+    "best_shift": -0.8,
+    "median_dist_best": 3.23
+   },
+   "start": {
+    "median_dist_at_0": 3.37,
+    "best_shift": -0.4,
+    "median_dist_best": 3.05
+   }
+  },
+  "3827": {
+   "n": 205,
+   "pair_score": 1.0,
+   "names": [
+    "Brazil",
+    "Serbia",
+    "Brazil",
+    "Serbia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.21,
+    "best_shift": -0.6,
+    "median_dist_best": 2.75
+   },
+   "start": {
+    "median_dist_at_0": 2.66,
+    "best_shift": -0.2,
+    "median_dist_best": 2.61
+   }
+  },
+  "3828": {
+   "n": 222,
+   "pair_score": 1.0,
+   "names": [
+    "Wales",
+    "Iran",
+    "Wales",
+    "Iran"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.51,
+    "best_shift": -0.6,
+    "median_dist_best": 3.0
+   },
+   "start": {
+    "median_dist_at_0": 3.06,
+    "best_shift": -0.4,
+    "median_dist_best": 2.97
+   }
+  },
+  "3829": {
+   "n": 244,
+   "pair_score": 1.0,
+   "names": [
+    "Qatar",
+    "Senegal",
+    "Qatar",
+    "Senegal"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.24,
+    "best_shift": -0.4,
+    "median_dist_best": 3.02
+   },
+   "start": {
+    "median_dist_at_0": 2.94,
+    "best_shift": 0.0,
+    "median_dist_best": 2.94
+   }
+  },
+  "3830": {
+   "n": 266,
+   "pair_score": 1.0,
+   "names": [
+    "Netherlands",
+    "Ecuador",
+    "Netherlands",
+    "Ecuador"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.12,
+    "best_shift": -0.6,
+    "median_dist_best": 2.83
+   },
+   "start": {
+    "median_dist_at_0": 2.85,
+    "best_shift": -0.4,
+    "median_dist_best": 2.79
+   }
+  },
+  "3831": {
+   "n": 237,
+   "pair_score": 1.0,
+   "names": [
+    "England",
+    "United States",
+    "England",
+    "United States"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.43,
+    "best_shift": -1.2,
+    "median_dist_best": 2.78
+   },
+   "start": {
+    "median_dist_at_0": 3.01,
+    "best_shift": -0.6,
+    "median_dist_best": 2.68
+   }
+  },
+  "3832": {
+   "n": 234,
+   "pair_score": 1.0,
+   "names": [
+    "Tunisia",
+    "Australia",
+    "Tunisia",
+    "Australia"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.28,
+    "best_shift": -2.0,
+    "median_dist_best": 3.15
+   },
+   "start": {
+    "median_dist_at_0": 4.04,
+    "best_shift": -1.2,
+    "median_dist_best": 3.02
+   }
+  },
+  "3833": {
+   "n": 210,
+   "pair_score": 1.0,
+   "names": [
+    "Poland",
+    "Saudi Arabia",
+    "Poland",
+    "Saudi Arabia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.36,
+    "best_shift": -1.2,
+    "median_dist_best": 2.74
+   },
+   "start": {
+    "median_dist_at_0": 2.99,
+    "best_shift": -0.6,
+    "median_dist_best": 2.68
+   }
+  },
+  "3834": {
+   "n": 191,
+   "pair_score": 1.0,
+   "names": [
+    "France",
+    "Denmark",
+    "France",
+    "Denmark"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.33,
+    "best_shift": -1.2,
+    "median_dist_best": 2.47
+   },
+   "start": {
+    "median_dist_at_0": 2.71,
+    "best_shift": -0.4,
+    "median_dist_best": 2.42
+   }
+  },
+  "3835": {
+   "n": 214,
+   "pair_score": 1.0,
+   "names": [
+    "Argentina",
+    "Mexico",
+    "Argentina",
+    "Mexico"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.86,
+    "best_shift": -1.0,
+    "median_dist_best": 2.93
+   },
+   "start": {
+    "median_dist_at_0": 3.3,
+    "best_shift": -0.6,
+    "median_dist_best": 2.91
+   }
+  },
+  "3836": {
+   "n": 273,
+   "pair_score": 1.0,
+   "names": [
+    "Japan",
+    "Costa Rica",
+    "Japan",
+    "Costa Rica"
+   ],
+   "interp": {
+    "median_dist_at_0": 2.59,
+    "best_shift": -0.2,
+    "median_dist_best": 2.53
+   },
+   "start": {
+    "median_dist_at_0": 2.35,
+    "best_shift": 0.0,
+    "median_dist_best": 2.35
+   }
+  },
+  "3837": {
+   "n": 225,
+   "pair_score": 1.0,
+   "names": [
+    "Belgium",
+    "Morocco",
+    "Belgium",
+    "Morocco"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.59,
+    "best_shift": -0.8,
+    "median_dist_best": 2.76
+   },
+   "start": {
+    "median_dist_at_0": 2.96,
+    "best_shift": -0.2,
+    "median_dist_best": 2.68
+   }
+  },
+  "3838": {
+   "n": 262,
+   "pair_score": 1.0,
+   "names": [
+    "Croatia",
+    "Canada",
+    "Croatia",
+    "Canada"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.64,
+    "best_shift": -1.2,
+    "median_dist_best": 2.97
+   },
+   "start": {
+    "median_dist_at_0": 3.83,
+    "best_shift": -0.6,
+    "median_dist_best": 2.88
+   }
+  },
+  "3839": {
+   "n": 265,
+   "pair_score": 1.0,
+   "names": [
+    "Spain",
+    "Germany",
+    "Spain",
+    "Germany"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.07,
+    "best_shift": -0.8,
+    "median_dist_best": 2.6
+   },
+   "start": {
+    "median_dist_at_0": 2.51,
+    "best_shift": -0.4,
+    "median_dist_best": 2.34
+   }
+  },
+  "3840": {
+   "n": 211,
+   "pair_score": 1.0,
+   "names": [
+    "Cameroon",
+    "Serbia",
+    "Cameroon",
+    "Serbia"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.4,
+    "best_shift": -0.8,
+    "median_dist_best": 2.67
+   },
+   "start": {
+    "median_dist_at_0": 2.96,
+    "best_shift": -0.4,
+    "median_dist_best": 2.52
+   }
+  },
+  "3841": {
+   "n": 220,
+   "pair_score": 1.0,
+   "names": [
+    "South Korea",
+    "Ghana",
+    "South Korea",
+    "Ghana"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.22,
+    "best_shift": -0.6,
+    "median_dist_best": 2.81
+   },
+   "start": {
+    "median_dist_at_0": 2.85,
+    "best_shift": 0.2,
+    "median_dist_best": 2.75
+   }
+  },
+  "3842": {
+   "n": 192,
+   "pair_score": 1.0,
+   "names": [
+    "Brazil",
+    "Switzerland",
+    "Brazil",
+    "Switzerland"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.08,
+    "best_shift": -0.4,
+    "median_dist_best": 2.73
+   },
+   "start": {
+    "median_dist_at_0": 2.75,
+    "best_shift": -0.2,
+    "median_dist_best": 2.74
+   }
+  },
+  "3843": {
+   "n": 185,
+   "pair_score": 1.0,
+   "names": [
+    "Portugal",
+    "Uruguay",
+    "Portugal",
+    "Uruguay"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.91,
+    "best_shift": -1.0,
+    "median_dist_best": 2.94
+   },
+   "start": {
+    "median_dist_at_0": 3.16,
+    "best_shift": -0.2,
+    "median_dist_best": 2.87
+   }
+  },
+  "3844": {
+   "n": 200,
+   "pair_score": 1.0,
+   "names": [
+    "Ecuador",
+    "Senegal",
+    "Ecuador",
+    "Senegal"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.04,
+    "best_shift": -1.0,
+    "median_dist_best": 3.29
+   },
+   "start": {
+    "median_dist_at_0": 3.54,
+    "best_shift": -0.8,
+    "median_dist_best": 3.13
+   }
+  },
+  "3845": {
+   "n": 249,
+   "pair_score": 1.0,
+   "names": [
+    "Netherlands",
+    "Qatar",
+    "Netherlands",
+    "Qatar"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.03,
+    "best_shift": -1.0,
+    "median_dist_best": 3.0
+   },
+   "start": {
+    "median_dist_at_0": 3.31,
+    "best_shift": -0.4,
+    "median_dist_best": 2.94
+   }
+  },
+  "3846": {
+   "n": 190,
+   "pair_score": 1.0,
+   "names": [
+    "Wales",
+    "England",
+    "Wales",
+    "England"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.37,
+    "best_shift": -0.8,
+    "median_dist_best": 2.59
+   },
+   "start": {
+    "median_dist_at_0": 2.65,
+    "best_shift": -0.2,
+    "median_dist_best": 2.55
+   }
+  },
+  "3847": {
+   "n": 244,
+   "pair_score": 1.0,
+   "names": [
+    "Iran",
+    "United States",
+    "Iran",
+    "United States"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.1,
+    "best_shift": -1.2,
+    "median_dist_best": 3.03
+   },
+   "start": {
+    "median_dist_at_0": 3.85,
+    "best_shift": -0.8,
+    "median_dist_best": 2.81
+   }
+  },
+  "3848": {
+   "n": 173,
+   "pair_score": 1.0,
+   "names": [
+    "Australia",
+    "Denmark",
+    "Australia",
+    "Denmark"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.68,
+    "best_shift": -1.2,
+    "median_dist_best": 3.28
+   },
+   "start": {
+    "median_dist_at_0": 3.58,
+    "best_shift": -0.4,
+    "median_dist_best": 3.17
+   }
+  },
+  "3849": {
+   "n": 185,
+   "pair_score": 1.0,
+   "names": [
+    "Tunisia",
+    "France",
+    "Tunisia",
+    "France"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.8,
+    "best_shift": -1.4,
+    "median_dist_best": 3.52
+   },
+   "start": {
+    "median_dist_at_0": 3.61,
+    "best_shift": -0.4,
+    "median_dist_best": 3.49
+   }
+  },
+  "3850": {
+   "n": 175,
+   "pair_score": 1.0,
+   "names": [
+    "Poland",
+    "Argentina",
+    "Poland",
+    "Argentina"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.05,
+    "best_shift": 0.0,
+    "median_dist_best": 3.05
+   },
+   "start": {
+    "median_dist_at_0": 2.89,
+    "best_shift": 0.2,
+    "median_dist_best": 2.88
+   }
+  },
+  "3851": {
+   "n": 238,
+   "pair_score": 1.0,
+   "names": [
+    "Saudi Arabia",
+    "Mexico",
+    "Saudi Arabia",
+    "Mexico"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.33,
+    "best_shift": -1.4,
+    "median_dist_best": 2.9
+   },
+   "start": {
+    "median_dist_at_0": 3.98,
+    "best_shift": -0.8,
+    "median_dist_best": 2.97
+   }
+  },
+  "3852": {
+   "n": 254,
+   "pair_score": 1.0,
+   "names": [
+    "Croatia",
+    "Belgium",
+    "Croatia",
+    "Belgium"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.08,
+    "best_shift": -0.8,
+    "median_dist_best": 3.37
+   },
+   "start": {
+    "median_dist_at_0": 3.42,
+    "best_shift": -0.4,
+    "median_dist_best": 3.09
+   }
+  },
+  "3853": {
+   "n": 229,
+   "pair_score": 1.0,
+   "names": [
+    "Canada",
+    "Morocco",
+    "Canada",
+    "Morocco"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.79,
+    "best_shift": -0.8,
+    "median_dist_best": 3.32
+   },
+   "start": {
+    "median_dist_at_0": 3.12,
+    "best_shift": -0.2,
+    "median_dist_best": 2.93
+   }
+  },
+  "3854": {
+   "n": 285,
+   "pair_score": 1.0,
+   "names": [
+    "Japan",
+    "Spain",
+    "Japan",
+    "Spain"
+   ],
+   "interp": {
+    "median_dist_at_0": 4.08,
+    "best_shift": -1.2,
+    "median_dist_best": 2.76
+   },
+   "start": {
+    "median_dist_at_0": 3.3,
+    "best_shift": -0.6,
+    "median_dist_best": 2.57
+   }
+  },
+  "3855": {
+   "n": 236,
+   "pair_score": 1.0,
+   "names": [
+    "Costa Rica",
+    "Germany",
+    "Costa Rica",
+    "Germany"
+   ],
+   "interp": {
+    "median_dist_at_0": 2.99,
+    "best_shift": 0.0,
+    "median_dist_best": 2.99
+   },
+   "start": {
+    "median_dist_at_0": 3.35,
+    "best_shift": 0.6,
+    "median_dist_best": 2.97
+   }
+  },
+  "3856": {
+   "n": 258,
+   "pair_score": 1.0,
+   "names": [
+    "Ghana",
+    "Uruguay",
+    "Ghana",
+    "Uruguay"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.66,
+    "best_shift": -0.8,
+    "median_dist_best": 2.93
+   },
+   "start": {
+    "median_dist_at_0": 3.28,
+    "best_shift": -0.6,
+    "median_dist_best": 2.68
+   }
+  },
+  "3857": {
+   "n": 176,
+   "pair_score": 1.0,
+   "names": [
+    "South Korea",
+    "Portugal",
+    "South Korea",
+    "Portugal"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.4,
+    "best_shift": -0.8,
+    "median_dist_best": 2.46
+   },
+   "start": {
+    "median_dist_at_0": 2.59,
+    "best_shift": -0.2,
+    "median_dist_best": 2.32
+   }
+  },
+  "3858": {
+   "n": 148,
+   "pair_score": 1.0,
+   "names": [
+    "Serbia",
+    "Switzerland",
+    "Serbia",
+    "Switzerland"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.6,
+    "best_shift": -1.0,
+    "median_dist_best": 2.61
+   },
+   "start": {
+    "median_dist_at_0": 2.98,
+    "best_shift": -0.4,
+    "median_dist_best": 2.64
+   }
+  },
+  "3859": {
+   "n": 231,
+   "pair_score": 1.0,
+   "names": [
+    "Cameroon",
+    "Brazil",
+    "Cameroon",
+    "Brazil"
+   ],
+   "interp": {
+    "median_dist_at_0": 3.8,
+    "best_shift": -0.8,
+    "median_dist_best": 2.94
+   },
+   "start": {
+    "median_dist_at_0": 3.18,
+    "best_shift": -0.4,
+    "median_dist_best": 2.86
+   }
+  }
+ }
+}
