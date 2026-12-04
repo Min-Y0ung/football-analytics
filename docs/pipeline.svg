@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="530" viewBox="0 0 1160 530" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#777"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c8384c"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2474a6"/></marker>
+    <style>
+      .t{font-size:14px;font-weight:700;fill:#1d1d1f}
+      .s{font-size:11.5px;fill:#555}
+      .h{font-size:12px;font-weight:700;fill:#888;letter-spacing:.04em}
+      .data{fill:#ececec;stroke:#b5b5b5}
+      .step{fill:#fafafa;stroke:#b5b5b5}
+      .red{fill:#fdecee;stroke:#c8384c;stroke-width:2}
+      .blue{fill:#e8f2f9;stroke:#2474a6;stroke-width:2}
+      .e{fill:none;stroke:#777;stroke-width:1.5}
+      .er{fill:none;stroke:#c8384c;stroke-width:2}
+      .eb{fill:none;stroke:#2474a6;stroke-width:2}
+      .d{stroke-dasharray:5 4}
+      .l{font-size:11px;fill:#777}
+    </style>
+  </defs>
+  <rect width="1160" height="530" fill="#ffffff"/>
+
+  <!-- column headers -->
+  <text class="h" x="20" y="18">데이터</text>
+  <text class="h" x="230" y="18">준비</text>
+  <text class="h" x="490" y="18">모델</text>
+  <text class="h" x="740" y="18">점수</text>
+  <text class="h" x="990" y="18">검증 · 결과</text>
+
+  <!-- data -->
+  <rect class="data" x="20" y="60" width="170" height="52" rx="8"/>
+  <text class="t" x="32" y="82">StatsBomb 360</text><text class="s" x="32" y="100">Euro·레버쿠젠·WC22</text>
+  <rect class="data" x="20" y="215" width="170" height="52" rx="8"/>
+  <text class="t" x="32" y="237">PFF 월드컵 64경기</text><text class="s" x="32" y="255">방송 기반 트래킹+이벤트</text>
+  <rect class="data" x="20" y="400" width="170" height="52" rx="8"/>
+  <text class="t" x="32" y="422">DFL 7경기</text><text class="s" x="32" y="440">22명 실측 트래킹</text>
+
+  <!-- prep -->
+  <rect class="step" x="230" y="30" width="200" height="52" rx="8"/>
+  <text class="t" x="242" y="52">01 압박 이벤트</text><text class="s" x="242" y="70">exPress 라벨: 5초 안 탈환</text>
+  <rect class="step" x="230" y="100" width="200" height="52" rx="8"/>
+  <text class="t" x="242" y="122">02 6초 맥락</text><text class="s" x="242" y="140">공을 잃은 뒤 지난 시간</text>
+  <rect class="step" x="230" y="185" width="200" height="52" rx="8"/>
+  <text class="t" x="242" y="207">03 규칙 압박 감지</text><text class="s" x="242" y="225">4.6 m 안으로 접근, 30,902건</text>
+  <rect class="step" x="230" y="260" width="200" height="52" rx="8"/>
+  <text class="t" x="242" y="282">04 시간 맞추기</text><text class="s" x="242" y="300">StatsBomb ↔ PFF 영상 시간</text>
+  <rect class="step" x="230" y="330" width="200" height="52" rx="8"/>
+  <text class="t" x="242" y="352">05 분석가 압박 고정</text><text class="s" x="242" y="370">트래킹 위 12,037건</text>
+  <rect class="step" x="230" y="400" width="200" height="52" rx="8"/>
+  <text class="t" x="242" y="422">08 OBSO 파라미터 검토</text><text class="s" x="242" y="440">DFL 적합 → 논문 값 유지</text>
+
+  <!-- model -->
+  <rect class="step" x="490" y="100" width="190" height="52" rx="8"/>
+  <text class="t" x="502" y="122">06 xP 학습</text><text class="s" x="502" y="140">4종 × 시드 3, AUC 0.614</text>
+
+  <!-- scores -->
+  <rect class="red" x="740" y="150" width="200" height="56" rx="8"/>
+  <text class="t" x="752" y="173">07 압박의 질</text><text class="s" x="752" y="192">고스트 반사실 × 구역 가치</text>
+  <rect class="blue" x="740" y="330" width="200" height="56" rx="8"/>
+  <text class="t" x="752" y="353">09 수비 위치 선정</text><text class="s" x="752" y="372">상대 공격 1초마다 OBSO, 섀플리</text>
+
+  <!-- eval -->
+  <rect class="step" x="990" y="150" width="150" height="52" rx="8"/>
+  <text class="t" x="1002" y="172">10 평가</text><text class="s" x="1002" y="190">신뢰도, 슈팅 AUC</text>
+  <rect class="step" x="990" y="240" width="150" height="52" rx="8"/>
+  <text class="t" x="1002" y="262">11 평점 두 개</text><text class="s" x="1002" y="280">10점, 합치지 않음</text>
+  <rect class="step" x="990" y="330" width="150" height="52" rx="8"/>
+  <text class="t" x="1002" y="352">12 팀 단위 검증</text><text class="s" x="1002" y="370">다른 경기 허용 xG</text>
+
+  <!-- edges: data -> prep -->
+  <path class="e" d="M190,86 H210 V56 H228" marker-end="url(#a)"/>
+  <path class="e" d="M210,86 V126 H228" marker-end="url(#a)"/>
+  <path class="e" d="M190,241 H210 V211 H228" marker-end="url(#a)"/>
+  <path class="e" d="M210,241 V286 H228" marker-end="url(#a)"/>
+  <path class="e" d="M190,426 H228" marker-end="url(#a)"/>
+  <!-- PFF -> 09 (all opponent possessions) -->
+  <path class="eb" d="M20,250 H10 V490 H840 V388" marker-end="url(#ab)"/>
+  <text class="l" x="460" y="484">PFF 트래킹 전체 (상대 공격 21.6만 장면)</text>
+
+  <!-- prep -> model -->
+  <path class="e" d="M430,56 H460 V118 H488" marker-end="url(#a)"/>
+  <path class="e" d="M430,126 H488" marker-end="url(#a)"/>
+  <path class="e" d="M330,312 V328" marker-end="url(#a)"/>
+  <path class="e d" d="M430,356 H475 V142 H488" marker-end="url(#a)"/>
+  <text class="l" x="440" y="396">xP 트래킹 시험</text>
+
+  <!-- red line -->
+  <path class="er" d="M680,126 H710 V170 H738" marker-end="url(#ar)"/>
+  <path class="er" d="M430,211 H600 V190 H738" marker-end="url(#ar)"/>
+  <text class="l" x="560" y="228">우리 규칙 압박에 점수</text>
+
+  <!-- blue line -->
+  <path class="eb d" d="M430,426 H720 V366 H738" marker-end="url(#ab)"/>
+
+  <!-- scores -> eval bus -->
+  <path class="er" d="M940,178 H965"/>
+  <path class="eb" d="M940,358 H965"/>
+  <path class="e" d="M965,176 V356"/>
+  <path class="e" d="M965,176 H988" marker-end="url(#a)"/>
+  <path class="e" d="M965,266 H988" marker-end="url(#a)"/>
+  <path class="e" d="M965,356 H988" marker-end="url(#a)"/>
+
+  <!-- legend -->
+  <rect x="740" y="40" width="14" height="14" rx="3" class="red"/><text class="s" x="762" y="52">압박의 질 (xP, exPress 확장)</text>
+  <rect x="740" y="66" width="14" height="14" rx="3" class="blue"/><text class="s" x="762" y="78">수비 위치 선정 (수비 OBSO)</text>
+  <line x1="740" y1="100" x2="770" y2="100" class="e d"/><text class="s" x="778" y="104">시험·검토용 (점수에 직접 안 들어감)</text>
+</svg>
