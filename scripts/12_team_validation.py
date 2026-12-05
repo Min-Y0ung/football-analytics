@@ -9,7 +9,7 @@ Team-match scores
             (ghost) shape.  pos_adj = same after removing the league mean per ball-x band,
             so teams that defend deep are not rewarded or punished for where the ball is.
   press   : mean over the team's presses of the summed off-ball credit (linear ghost),
-            xp_val (credit x zone weight, goals).
+            xp_val (credit x zone weight, goals), presses before our defensive third.
   danger  : mean OBSO danger the team allowed (the map the positioning score is built on).
 
 Leave-one-match-out: predictor for (team, match m) = mean of the team's score over its
@@ -34,7 +34,7 @@ from scipy.stats import rankdata, spearmanr
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from opress.paths import RESULTS  # noqa: E402
 from opress.pff import RAW, match_ids  # noqa: E402
-from opress.scores import positioning_files  # noqa: E402
+from opress.scores import PRESS_ZONES, positioning_files  # noqa: E402
 from opress.zones import BANDS, shots  # noqa: E402
 
 B = 2000
@@ -69,7 +69,7 @@ def pos_scores():
 
 def press_scores(tm):
     x = pd.read_pickle(RESULTS / "press" / "credits.pkl")
-    x = x[x.ghost == "linear"]
+    x = x[(x.ghost == "linear") & x.zone.isin(PRESS_ZONES)]
     p = x.groupby(["match_id", "team", "press_uid"]).xp_val.sum().groupby(["match_id", "team"]).mean()
     p = p.rename("press").reset_index().astype({"match_id": str})
     return p.merge(tm[["match_id", "team", "team_id"]], on=["match_id", "team"]).drop(columns="team")

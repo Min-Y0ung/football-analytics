@@ -15,7 +15,7 @@
   "pos": 0.225,
   "pos_adj": -0.065,
   "danger": 0.572,
-  "press": -0.136
+  "press": -0.15
  },
  "pos_other_matches": {
   "n": 128,
@@ -74,28 +74,28 @@
  "press_other_matches": {
   "n": 128,
   "rho": {
-   "est": -0.066,
+   "est": -0.079,
    "ci95": [
-    -0.243,
-    0.144
+    -0.261,
+    0.134
    ],
-   "share_lt0": 0.724
+   "share_lt0": 0.757
   },
   "partial_opp": {
-   "est": -0.056,
+   "est": -0.07,
    "ci95": [
-    -0.237,
-    0.155
+    -0.258,
+    0.143
    ],
-   "share_lt0": 0.695
+   "share_lt0": 0.733
   },
   "partial_opp_base": {
-   "est": 0.005,
+   "est": -0.01,
    "ci95": [
-    -0.177,
-    0.185
+    -0.2,
+    0.167
    ],
-   "share_lt0": 0.489
+   "share_lt0": 0.544
   }
  },
  "danger_other_matches": {

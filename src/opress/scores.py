@@ -2,6 +2,9 @@
 
 press        one row per (press, off-ball teammate), linear ghost; value in goals
              (credit x zone weight) minus the mean of the player's line in that zone.
+             Only presses before the opponent reaches our defensive third (PRESS_ZONES):
+             the press score is about pressing the build-up; deep defending is the
+             positioning score's job.
 positioning  one row per (defending second, outfield defender); Shapley and one-at-a-time
              OBSO credit minus the line x ball-zone mean.
 The adjustment removes "defenders deep in their own box always score high": a player is
@@ -30,9 +33,12 @@ def _relabel(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
+PRESS_ZONES = ("own half", "opp half", "opp third", "opp box area")  # not own third / own box area
+
+
 def press_rows() -> pd.DataFrame:
     x = pd.read_pickle(RESULTS / "press" / "credits.pkl")
-    x = x[x.ghost == "linear"].copy()
+    x = x[(x.ghost == "linear") & x.zone.isin(PRESS_ZONES)].copy()
     x["player_id"] = x.player_id.astype(str)
     per = pd.read_pickle(RESULTS / "press" / "presses.pkl").set_index("press_uid").period
     x["period"] = x.press_uid.map(per).astype(int)
