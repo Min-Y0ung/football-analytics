@@ -30,8 +30,8 @@ exPress는 StatsBomb 360 데이터로 "압박 후 5초 안에 공을 되찾을 �
 | 결과물 | 10점 평점 하나 | 10점 평점 하나 |
 
 - **고스트**는 "그 팀의 대형과 공 위치가 주어졌을 때 그 역할의 선수가 평소 서는 위치"이다. 경기마다 선수별로 `팀 중심 + a + B·공 위치`를 최소제곱으로 맞춘다. 실제 위치와 고스트의 차이가 위치 선정의 효과이다.
-- 두 점수는 **가중치로 합치지 않는다.** 서로 다른 능력이고, 선수 단위 상관도 0.16으로 낮다.
-- 두 점수 모두 같은 라인(수비/미드/공격) · 같은 구역의 평균을 뺀다. 자기 박스 앞에서 오래 수비한 팀의 수비수가 유리해지는 편향을 없애기 위해서다.
+- 두 점수는 **가중치로 합치지 않는다.** 서로 다른 능력이고, 선수 단위 상관도 0.13으로 낮다.
+- 두 점수 모두 같은 라인(수비/미드/공격) · 같은 구역의 평균을 뺀다. 자기 박스 앞에서 오래 수비한 팀의 수비수가 유리해지는 편향을 없애기 위해서다. 라인은 로스터 표기를 따르되, 그 전·후반에 실제로 수비 라인에 선 선수(가장 깊은 5명 안, 맨 뒤 선수와 7 m 이내)는 수비수로 본다. 윙백으로 내려선 윙어가 공격수 평균과 비교되지 않게 하기 위해서다.
 
 ### 데이터
 
@@ -79,13 +79,13 @@ PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치�
 
 - exPress 논문은 직전 행동 3개까지 쓴 XGBoost로 0.607이다. 이 연구는 트래킹으로 옮길 수 있도록 현재 장면만 쓴다.
 - 6초 맥락의 이득은 작지만 일관된다: +0.005~0.006, DeLong p = 1e-4 (360), 6e-4 (PFF).
-- 압박 점수에는 `base_t`를 쓴다. 패스길 모델은 예측은 더 잘하지만, 선수 한 명을 옮겼을 때의 반응이 장면마다 흔들려 기여의 신뢰도가 낮았다(0.17 vs 0.35).
+- 압박 점수에는 `base_t`를 쓴다. 패스길 모델은 예측은 더 잘하지만, 선수 한 명을 옮겼을 때의 반응이 장면마다 흔들려 기여의 신뢰도가 낮았다(0.17 vs 0.35, 라인 보정 변경 전 기준).
 
 **두 점수**
 
 | | 압박의 질 | 수비 위치 선정 |
 |---|---|---|
-| 경기 간 신뢰도 (Spearman-Brown, 4경기 이상 선수) | 0.35 | **0.53** (한 명씩 0.39, 섀플리 우위 +0.14 [0.06, 0.22], 200/200 분할) |
+| 경기 간 신뢰도 (Spearman-Brown, 4경기 이상 선수) | 0.34 [0.21, 0.45] | **0.50** [0.36, 0.61] (한 명씩 0.39, 섀플리 우위 +0.10 [0.03, 0.19], 199/200 분할) |
 | 가치 모델의 예측력 | xP AUC 0.614 | 위험도 → 10초 안 상대 슈팅 AUC **0.81** (구역 안 0.55–0.68) |
 | 팀 단위 외부 검증 (다른 경기 허용 xG와의 ρ) | −0.07, 관계 없음 | 위험도 +0.31 [0.10, 0.46]; 선수 점수 합 −0.15 [−0.30, 0.03] |
 | 평가 선수 (180분 이상) | 317명 | 314명 |
@@ -100,16 +100,16 @@ PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치�
 
 | 압박의 질 | 수비 위치 선정 |
 |---|---|
-| Tyler Adams (USA) 8.5 | Kaoru Mitoma (JPN, FWD) 8.8 |
-| Pedri (ESP) 8.4 | Joe Rodon (WAL) 8.6 |
-| Aurélien Tchouaméni (FRA) 8.1 | Antonio Rüdiger (GER) 8.4 |
-| Nikola Milenković (SRB) 8.1 | Jorge Sánchez (MEX) 8.3 |
-| Sergio Busquets (ESP) 7.9 | Kyle Walker (ENG) 8.2 |
+| Tyler Adams (USA) 8.6 | Joe Rodon (WAL) 8.7 |
+| Pedri (ESP) 8.5 | Antonio Rüdiger (GER) 8.4 |
+| Nikola Milenković (SRB) 8.1 | Jorge Sánchez (MEX) 8.4 |
+| Aurélien Tchouaméni (FRA) 8.1 | Kyle Walker (ENG) 8.3 |
+| Sofiane Boufal (MAR) 8.0 | Steven Vitória (CAN) 8.3 |
 
 ### 설계 결정과 근거
 
 - **압박은 양이 아니라 질로 본다.** 압박 횟수는 신뢰도가 0.92로 높지만 많이 뛴 것만 잰다. 점수는 압박 장면당 평균 기여다.
-- **섀플리 기여.** 한 명씩 옮기면 두 수비수가 같은 공간을 나눠 막을 때 둘 다 기여가 0이 된다. 무작위 순서 16개로 섀플리 값을 근사했고, 신뢰도가 0.39에서 0.53으로 올랐다.
+- **섀플리 기여.** 한 명씩 옮기면 두 수비수가 같은 공간을 나눠 막을 때 둘 다 기여가 0이 된다. 무작위 순서 16개로 섀플리 값을 근사했고, 신뢰도가 0.39에서 0.50으로 올랐다.
 - **OBSO는 상대 공격 전체에 적용한다.** 압박 순간만 쓰면 내려앉은 수비를 평가하지 못한다. 신뢰도는 비슷하고(0.54 → 0.53), 슈팅 예측은 0.79에서 0.81로 올랐다.
 - **OBSO 파라미터는 논문 값을 유지한다.** DFL 패스로 맞춘 값은 공을 누가 잡는지는 더 잘 맞혔지만(검증 NLL 1.03 → 0.57), 실제 상대 슈팅 예측은 논문 값이 조금 나았다(0.811 vs 0.806). 목적이 실점 위험이라 슈팅 예측으로 골랐다.
 - **6초 맥락은 피처로만 넣는다.** 라벨은 exPress와 같은 5초 안 탈환이고, 6초 규칙은 압박 직전 상황(공을 잃은 지 얼마나 됐나)을 설명하는 입력이다.
@@ -117,10 +117,10 @@ PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치�
 
 ### 한계
 
-- 압박 점수의 신뢰도(0.35)는 아직 낮고, 팀 실점 위험과의 연결도 보이지 않는다. 개별 선수를 단정하기엔 약하다.
+- 압박 점수의 신뢰도(0.34)는 아직 낮고, 팀 실점 위험과의 연결도 보이지 않는다. 개별 선수를 단정하기엔 약하다.
 - PFF 트래킹 위치의 상당 부분이 화면 밖 추정값이다.
 - 평점 척도(6.8 / 0.6)는 임시값이다.
-- 수비 위치 1위가 공격수(미토마)인 것처럼 의외의 결과는 장면을 직접 확인해야 한다.
+- 라인 판정 규칙(5명, 7 m)은 단순한 기준이다. 로스터 표기로 공격수인 미토마는 독일·스페인전 후반에 윙백으로 섰는데, 처음에는 공격수 평균과 비교돼 수비 위치 1위(8.8)로 나왔다. 수비 라인 판정을 넣은 뒤에는 6.4(244위)다. 비교 기준이 평점을 크게 바꿀 수 있다는 사례다.
 - 월드컵 한 대회라 선수당 경기 수가 3–7경기로 적다.
 - 팀 단위 평가(팀 수비 조직력, 압박 시퀀스)는 하지 않는다. 32팀이 3–7경기씩, 조 편성에 따라 고르지 않은 상대를 만나는 토너먼트에서는 팀 점수의 신뢰도와 상대 수준 보정을 믿을 만하게 추정하기 어렵다. 모든 팀이 서로 만나는 리그 한 시즌 데이터에서 할 향후 과제로 남긴다.
 
@@ -175,6 +175,6 @@ Two separate player scores for off-ball defending, computed on the 64 PFF FC Wor
 - **Press quality.** For each tracking-detected press, every off-ball teammate is moved to a *ghost* position (where a player in that role ordinarily stands given team shape and ball), and the drop in xP (probability of regaining the ball within 5 s, the exPress label) is the player's credit, weighted by the goal value of a regain in that zone. xP is a gradient-boosting model trained on StatsBomb 360 (Euro 2020/2024, Leverkusen 23/24), tested on the 360 World Cup 2022 set (AUC 0.601 for the model used, 0.614 best) and on 12,037 analyst-tagged presses placed on PFF tracking (0.623 best). A "6-second rule" context feature (time since the pressing team lost the ball) adds a small but significant +0.005 AUC.
 - **Defensive positioning.** Spearman's OBSO turned around: every second of the opponent's possession, danger = sum over the pitch of where the ball goes next × attacking pitch control × location xG. A defender's credit is his Shapley share of the danger increase when defenders are moved to their ghosts. Danger predicts an opponent shot within 10 s with AUC 0.81.
 
-Both scores are adjusted by line × zone means and reported as two separate 10-point ratings (empirical-Bayes shrinkage); they are never combined. Cross-match reliability is 0.35 (press) and 0.53 (positioning; 0.39 with one-at-a-time credit). In a leave-one-match-out team check, a team's mean OBSO danger predicts the xG it concedes in another match (ρ 0.31, still 0.20 after controlling for past xG conceded); summed player credits point the right way but are not significant, because the ghost already absorbs the team's overall shape. PFF analyst grades are not used for validation: they grade the whole match, not pressing or positioning.
+Both scores are adjusted by line × zone means and reported as two separate 10-point ratings (empirical-Bayes shrinkage); they are never combined. Cross-match reliability is 0.34 (press) and 0.50 (positioning; 0.39 with one-at-a-time credit). Lines follow the roster, except that a player who stood in the back line in that half counts as a defender. In a leave-one-match-out team check, a team's mean OBSO danger predicts the xG it concedes in another match (ρ 0.31, still 0.20 after controlling for past xG conceded); summed player credits point the right way but are not significant, because the ghost already absorbs the team's overall shape. PFF analyst grades are not used for validation: they grade the whole match, not pressing or positioning.
 
 `trajectory/` holds the first phase of the project (ST-GNN trajectory prediction on Metrica data, reported at the midterm).

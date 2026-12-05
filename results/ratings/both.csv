@@ -1,315 +1,315 @@
 player_id,name,team,line,press,positioning
-1339,Tyler Adams,United States,MID,8.5,6.8
-1530,Pedri,Spain,MID,8.4,6.8
-3888,Aurélien Tchouaméni,France,MID,8.1,7.0
-12576,Nikola Milenkovic,Serbia,DEF,8.1,8.0
-1519,Sergio Busquets,Spain,MID,7.9,6.7
-401,Sofiane Boufal,Morocco,FWD,7.9,7.0
+1339,Tyler Adams,United States,MID,8.6,6.8
+1530,Pedri,Spain,MID,8.5,6.8
+12576,Nikola Milenkovic,Serbia,DEF,8.1,8.1
+3888,Aurélien Tchouaméni,France,MID,8.1,6.8
+401,Sofiane Boufal,Morocco,FWD,8.0,7.0
 13861,Bruno Petkovic,Croatia,FWD,7.9,6.0
 1394,Alvaro Morata,Spain,FWD,7.9,6.9
 11841,Hidemasa Morita,Japan,MID,7.9,6.6
-13824,Kye Rowles,Australia,DEF,7.9,7.5
-10704,Kaoru Mitoma,Japan,FWD,7.8,8.8
+13824,Kye Rowles,Australia,DEF,7.9,7.6
+1519,Sergio Busquets,Spain,MID,7.8,6.2
 449,Aaron Mooy,Australia,MID,7.8,6.7
 1696,Marco Asensio,Spain,FWD,7.8,6.2
-12586,Sofyan Amrabat,Morocco,MID,7.7,7.1
-6895,Rodrigo de Paul,Argentina,MID,7.7,6.6
-754,Kendall Waston,Costa Rica,DEF,7.7,6.5
-2134,Moises Caicedo,Ecuador,MID,7.7,6.2
+6895,Rodrigo de Paul,Argentina,MID,7.8,6.6
+754,Kendall Waston,Costa Rica,DEF,7.7,6.6
+2134,Moises Caicedo,Ecuador,MID,7.7,6.3
 1034,Jhegson Méndez,Ecuador,MID,7.7,6.8
 13121,Yunus Musah,United States,MID,7.7,7.0
-21,Phil Foden,England,FWD,7.6,7.1
-5195,Piero Hincapie,Ecuador,DEF,7.6,7.5
-1532,Ousmane Dembele,France,FWD,7.6,7.0
-13998,Salem Al-Dawsari,Saudi Arabia,MID,7.6,6.5
-428,Ismaïla Sarr,Senegal,FWD,7.6,7.2
+1532,Ousmane Dembele,France,FWD,7.7,7.0
+21,Phil Foden,England,FWD,7.7,7.1
+5195,Piero Hincapie,Ecuador,DEF,7.6,7.6
+13998,Salem Al-Dawsari,Saudi Arabia,MID,7.6,6.6
 4616,Joshua Kimmich,Germany,MID,7.6,7.5
+428,Ismaïla Sarr,Senegal,FWD,7.6,7.2
 13980,Saeid Ezatolahi,Iran,MID,7.6,6.6
-9947,Milos Veljkovic,Serbia,DEF,7.6,7.8
-5029,Silvan Widmer,Switzerland,DEF,7.5,7.2
-4408,Salis Abdul Samed,Ghana,MID,7.5,6.7
+5029,Silvan Widmer,Switzerland,DEF,7.6,7.3
+9947,Milos Veljkovic,Serbia,DEF,7.6,7.9
+4408,Salis Abdul Samed,Ghana,MID,7.5,6.8
 3890,Youssouf Fofana,France,MID,7.5,6.7
+12586,Sofyan Amrabat,Morocco,MID,7.5,6.6
 8129,Marcelo Brozovic,Croatia,MID,7.5,6.8
 195,Richarlison,Brazil,FWD,7.5,6.3
-3846,Marquinhos,Brazil,DEF,7.4,7.6
-3856,Leandro Paredes,Argentina,MID,7.4,7.1
+3846,Marquinhos,Brazil,DEF,7.4,7.7
 2087,Takehiro Tomiyasu,Japan,DEF,7.4,6.5
-395,Pierre-Emile Höjbjerg,Denmark,MID,7.4,6.9
-8327,Marten De Roon,Netherlands,MID,7.4,7.3
+395,Pierre-Emile Höjbjerg,Denmark,MID,7.4,7.0
+3856,Leandro Paredes,Argentina,MID,7.4,7.1
 107,Christian Pulisic,United States,FWD,7.4,7.0
-157,Granit Xhaka,Switzerland,MID,7.4,6.9
+8327,Marten De Roon,Netherlands,MID,7.4,7.4
+157,Granit Xhaka,Switzerland,MID,7.4,7.0
 3870,Kylian Mbappé,France,FWD,7.4,7.0
+1534,Antoine Griezmann,France,MID,7.4,6.4
 4737,Jesper Lindström,Denmark,MID,7.4,6.6
-8061,Danilo,Brazil,DEF,7.4,6.9
-4695,Nico Elvedi,Switzerland,DEF,7.4,7.5
-1334,Weston McKennie,United States,MID,7.4,6.8
-1534,Antoine Griezmann,France,MID,7.4,6.3
-13992,Ali Al-Bulayhi,Saudi Arabia,DEF,7.4,7.3
-8054,Adrien Rabiot,France,MID,7.3,6.4
-12960,Ricardo Rodriguez,Switzerland,DEF,7.3,7.2
-4606,Dayot Upamecano,France,DEF,7.3,7.1
-8031,Mohammed Kudus,Ghana,MID,7.3,6.5
+1334,Weston McKennie,United States,MID,7.4,6.9
+8061,Danilo,Brazil,DEF,7.4,7.0
+4695,Nico Elvedi,Switzerland,DEF,7.4,7.6
+8054,Adrien Rabiot,France,MID,7.4,6.5
+13992,Ali Al-Bulayhi,Saudi Arabia,DEF,7.4,7.4
+12960,Ricardo Rodriguez,Switzerland,DEF,7.4,7.2
+4606,Dayot Upamecano,France,DEF,7.3,7.2
+10704,Kaoru Mitoma,Japan,FWD,7.3,6.4
+8031,Mohammed Kudus,Ghana,MID,7.3,6.6
+1336,Timothy Weah,United States,FWD,7.3,7.3
 8023,Lisandro Martinez,Argentina,DEF,7.3,7.6
 3848,Abdou Diallo,Senegal,DEF,7.3,8.0
-1336,Timothy Weah,United States,FWD,7.3,7.3
 1973,Antonee Robinson,United States,DEF,7.3,6.5
+8328,Remo Freuler,Switzerland,MID,7.3,6.9
+3930,Lucas Paquetá,Brazil,MID,7.3,6.2
 8343,Sergiño Dest,United States,DEF,7.3,7.4
-8328,Remo Freuler,Switzerland,MID,7.3,6.8
-240,Rúben Neves,Portugal,MID,7.3,7.3
-3930,Lucas Paquetá,Brazil,MID,7.3,6.1
-11,Nicolás Otamendi,Argentina,DEF,7.3,7.5
-84,Steven Bergwijn,Netherlands,FWD,7.3,7.2
-265,Declan Rice,England,MID,7.3,7.1
+11,Nicolás Otamendi,Argentina,DEF,7.3,7.6
 13781,Celso Borges,Costa Rica,MID,7.3,6.2
-2066,Ruben Dias,Portugal,DEF,7.3,7.5
-9939,Jakub Kaminski,Poland,MID,7.2,7.0
+2066,Ruben Dias,Portugal,DEF,7.3,7.6
+9939,Jakub Kaminski,Poland,MID,7.3,7.1
 10,John Stones,England,DEF,7.2,7.6
-3934,Karl Toko Ekambi,Cameroon,FWD,7.2,6.9
 13848,Kamil Glik,Poland,DEF,7.2,6.2
-3868,Ángel Di María,Argentina,FWD,7.2,7.1
-9981,Ritsu Doan,Japan,FWD,7.2,6.9
-3414,Alexis Vega,Mexico,FWD,7.2,7.1
-14003,Mohamed Kanno,Saudi Arabia,MID,7.2,6.2
-2443,Moon-hwan Kim,South Korea,DEF,7.2,6.5
 100,Mateo Kovacic,Croatia,MID,7.2,6.5
-14019,Yassine Meriah,Tunisia,DEF,7.2,6.8
-7443,Christian Eriksen,Denmark,MID,7.2,6.9
+3934,Karl Toko Ekambi,Cameroon,FWD,7.2,6.9
+14003,Mohamed Kanno,Saudi Arabia,MID,7.2,6.2
+9981,Ritsu Doan,Japan,FWD,7.2,6.9
+2443,Moon-hwan Kim,South Korea,DEF,7.2,6.5
+265,Declan Rice,England,MID,7.2,7.1
+3414,Alexis Vega,Mexico,FWD,7.2,7.1
 1683,Casemiro,Brazil,MID,7.2,6.1
-1789,Jules Kounde,France,DEF,7.2,7.0
+14019,Yassine Meriah,Tunisia,DEF,7.2,6.9
+7443,Christian Eriksen,Denmark,MID,7.2,6.9
+1687,Luka Modric,Croatia,MID,7.2,6.6
+1789,Jules Kounde,France,DEF,7.2,7.1
 1676,Eder Militao,Brazil,DEF,7.2,7.0
-1687,Luka Modric,Croatia,MID,7.2,6.5
-2075,Facundo Pellistri,Uruguay,FWD,7.2,7.2
-14004,Abdulelah Al-Malki,Saudi Arabia,MID,7.2,6.7
 18,Rodri,Spain,DEF,7.2,7.1
-1876,William Carvalho,Portugal,MID,7.1,7.0
-13228,Youssouf Sabaly,Senegal,DEF,7.1,6.7
-4624,Thomas Müller,Germany,MID,7.1,6.6
-10715,Julian Alvarez,Argentina,FWD,7.1,6.3
-3299,César Montes,Mexico,DEF,7.1,7.8
-214,Nampalys Mendy,Senegal,MID,7.1,7.2
+1876,William Carvalho,Portugal,MID,7.2,7.0
+4624,Thomas Müller,Germany,MID,7.2,6.6
+13228,Youssouf Sabaly,Senegal,DEF,7.2,6.8
+10715,Julian Alvarez,Argentina,FWD,7.2,6.3
+84,Steven Bergwijn,Netherlands,DEF,7.1,6.4
+3299,César Montes,Mexico,DEF,7.1,7.9
 71,Ben Davies,Wales,DEF,7.1,7.4
-233,Romain Saïss,Morocco,DEF,7.1,6.8
-8071,Sebastian Coates,Uruguay,DEF,7.1,7.1
+233,Romain Saïss,Morocco,DEF,7.1,6.9
+8071,Sebastian Coates,Uruguay,DEF,7.1,7.2
 13923,Gue-sung Cho,South Korea,FWD,7.1,6.3
 1681,Achraf Hakimi,Morocco,DEF,7.1,5.9
-926,Alistair Johnston,Canada,DEF,7.1,7.5
-2074,Raphinha,Brazil,FWD,7.1,7.2
-2088,Maya Yoshida,Japan,DEF,7.1,7.0
+2074,Raphinha,Brazil,FWD,7.1,7.3
+2075,Facundo Pellistri,Uruguay,FWD,7.1,6.9
+926,Alistair Johnston,Canada,DEF,7.1,7.6
+2088,Maya Yoshida,Japan,DEF,7.1,7.1
 13802,Daizen Maeda,Japan,FWD,7.1,5.9
-13995,Abdulelah Al-Amri,Saudi Arabia,DEF,7.1,7.1
 1695,Vinícius Junior,Brazil,FWD,7.1,6.9
-123,Luke Shaw,England,DEF,7.1,6.4
-12766,Bartosz Bereszynski,Poland,DEF,7.1,6.8
-4002,Nayef Aguerd,Morocco,DEF,7.1,7.4
-2106,Edson Alvarez,Mexico,MID,7.0,7.5
-13953,Karim Boudiaf,Qatar,MID,7.0,6.0
-1406,Pervis Estupinan,Ecuador,DEF,7.0,6.8
-14011,Saleh Al-Shehri,Saudi Arabia,FWD,7.0,6.4
+13995,Abdulelah Al-Amri,Saudi Arabia,DEF,7.1,7.1
+123,Luke Shaw,England,DEF,7.1,6.5
+12766,Bartosz Bereszynski,Poland,DEF,7.1,6.9
+4002,Nayef Aguerd,Morocco,DEF,7.1,7.5
+13953,Karim Boudiaf,Qatar,MID,7.1,6.0
+3868,Ángel Di María,Argentina,DEF,7.0,6.8
 83,Heung-min Son,South Korea,FWD,7.0,6.8
 13981,Ali Gholizadeh,Iran,FWD,7.0,6.6
-13978,Ramin Rezaeian,Iran,DEF,7.0,6.2
-8022,Jurrien Timber,Netherlands,DEF,7.0,7.4
+14011,Saleh Al-Shehri,Saudi Arabia,FWD,7.0,6.4
+1406,Pervis Estupinan,Ecuador,DEF,7.0,6.8
+13978,Ramin Rezaeian,Iran,DEF,7.0,6.3
+8022,Jurrien Timber,Netherlands,DEF,7.0,7.5
+1522,Frenkie de Jong,Netherlands,MID,7.0,7.9
 4142,Dylan Bronn,Tunisia,DEF,7.0,5.5
-13971,Ehsan Hajsafi,Iran,FWD,7.0,7.5
-13780,Keysher Fuller,Costa Rica,MID,7.0,7.5
 4661,Manuel Akanji,Switzerland,DEF,7.0,7.3
-8027,Noussair Mazraoui,Morocco,DEF,7.0,7.0
-1522,Frenkie de Jong,Netherlands,MID,7.0,7.8
 1545,Mathí­as Olivera,Uruguay,DEF,7.0,5.9
-4622,Kingsley Coman,France,FWD,7.0,7.6
-6018,Connor Roberts,Wales,DEF,7.0,6.7
+8027,Noussair Mazraoui,Morocco,DEF,7.0,7.1
+214,Nampalys Mendy,Senegal,MID,7.0,6.7
+14004,Abdulelah Al-Malki,Saudi Arabia,DEF,7.0,6.2
+4622,Kingsley Coman,France,FWD,7.0,7.7
+6018,Connor Roberts,Wales,DEF,7.0,6.8
 1593,Óscar Duarte,Costa Rica,DEF,7.0,6.7
-1896,Matty Cash,Poland,DEF,7.0,6.4
-9993,Kalidou Koulibaly,Senegal,DEF,7.0,7.0
-1368,Jose Gimenez,Uruguay,DEF,6.9,6.6
-14025,Youssef Msakni,Tunisia,FWD,6.9,6.6
-3734,Félix Torres,Ecuador,DEF,6.9,7.2
+1896,Matty Cash,Poland,DEF,7.0,6.5
+9993,Kalidou Koulibaly,Senegal,DEF,7.0,7.1
+1368,Jose Gimenez,Uruguay,DEF,7.0,6.7
+14025,Youssef Msakni,Tunisia,FWD,7.0,6.6
 13945,Boualem Khoukhi,Qatar,DEF,6.9,6.3
-4734,Filip Kostic,Serbia,DEF,6.9,5.9
+3734,Félix Torres,Ecuador,DEF,6.9,7.3
 4908,Dani Olmo,Spain,FWD,6.9,7.5
+4734,Filip Kostic,Serbia,DEF,6.9,6.0
 1698,Gareth Bale,Wales,FWD,6.9,6.3
-12664,Saša Lukić,Serbia,MID,6.9,7.7
-13864,Yahia Attiat-Allah,Morocco,DEF,6.9,5.4
 1991,Aleksandar Mitrovic,Serbia,FWD,6.9,6.5
-284,Nathan Aké,Netherlands,DEF,6.9,7.0
-13944,Abdelkarim Hassan,Qatar,DEF,6.9,6.4
-22,Kevin De Bruyne,Belgium,FWD,6.9,6.2
+13864,Yahia Attiat-Allah,Morocco,DEF,6.9,5.4
+284,Nathan Aké,Netherlands,DEF,6.9,7.1
+13944,Abdelkarim Hassan,Qatar,DEF,6.9,6.5
 13823,Craig Goodwin,Australia,FWD,6.9,6.6
-14028,Issam Jebali,Tunisia,FWD,6.9,5.9
+22,Kevin De Bruyne,Belgium,FWD,6.9,6.2
 12777,Abdelhamid Sabiri,Morocco,MID,6.9,7.0
+14028,Issam Jebali,Tunisia,FWD,6.9,5.9
 12502,Min Jae Kim,South Korea,DEF,6.9,7.8
-2099,Takuma Asano,Japan,FWD,6.9,5.8
+5116,Cristian Romero,Argentina,DEF,6.9,7.6
 1025,Kamal Miller,Canada,DEF,6.9,6.6
-5116,Cristian Romero,Argentina,DEF,6.9,7.5
-1931,Ethan Ampadu,Wales,MID,6.9,7.1
-37,Virgil van Dijk,Netherlands,DEF,6.9,6.6
-40,Dejan Lovren,Croatia,DEF,6.9,7.6
-13996,Hassan Tambakti,Saudi Arabia,DEF,6.9,8.0
+2099,Takuma Asano,Japan,FWD,6.9,5.8
+40,Dejan Lovren,Croatia,DEF,6.9,7.7
+37,Virgil van Dijk,Netherlands,DEF,6.9,6.7
+12664,Saša Lukić,Serbia,MID,6.9,7.5
+13996,Hassan Tambakti,Saudi Arabia,DEF,6.9,8.1
 7478,Milos Degenek,Australia,DEF,6.9,7.3
-13922,Woo-young Jung,South Korea,MID,6.9,7.3
-5085,Abdul Rahman Baba,Ghana,DEF,6.9,5.3
-4621,Jamal Musiala,Germany,FWD,6.8,6.6
-13982,Ahmad Nourollahi,Iran,MID,6.8,6.8
+240,Rúben Neves,Portugal,MID,6.9,6.2
+4621,Jamal Musiala,Germany,FWD,6.9,6.6
+5085,Abdul Rahman Baba,Ghana,DEF,6.9,5.4
+13982,Ahmad Nourollahi,Iran,MID,6.9,6.8
 4625,Robert Lewandowski,Poland,FWD,6.8,5.5
-20,Ilkay Gündogan,Germany,MID,6.8,6.9
-1168,Nouhou Tolo,Cameroon,DEF,6.8,7.0
+1168,Nouhou Tolo,Cameroon,DEF,6.8,7.1
+13780,Keysher Fuller,Costa Rica,MID,6.8,7.1
 6967,Riley McGree,Australia,MID,6.8,6.7
 4194,Randal Kolo Muani,France,FWD,6.8,6.8
-1960,Timothy Castagne,Belgium,DEF,6.8,6.4
-9820,Achraf Dari,Morocco,DEF,6.8,6.3
+1960,Timothy Castagne,Belgium,DEF,6.8,6.5
+4892,Josko Gvardiol,Croatia,DEF,6.8,7.0
 3895,Ismail Jakobs,Senegal,DEF,6.8,7.5
-4892,Josko Gvardiol,Croatia,DEF,6.8,6.9
-13937,Angelo Preciado,Ecuador,DEF,6.8,6.0
+9820,Achraf Dari,Morocco,DEF,6.8,6.4
 2111,Hirving Lozano,Mexico,FWD,6.8,6.7
-13962,Almoez Ali,Qatar,FWD,6.8,5.9
 213,Daniel Amartey,Ghana,DEF,6.8,6.3
+13937,Angelo Preciado,Ecuador,DEF,6.8,6.0
 1363,Inaki Williams,Ghana,FWD,6.8,6.0
-4717,Breel Embolo,Switzerland,FWD,6.8,6.7
+13962,Almoez Ali,Qatar,FWD,6.8,5.9
+4717,Breel Embolo,Switzerland,FWD,6.8,6.8
 4566,Rubén Vargas,Switzerland,DEF,6.8,6.9
+12820,Jakub Kiwior,Poland,DEF,6.8,6.5
 4666,Raphaël Guerreiro,Portugal,DEF,6.8,6.1
-12820,Jakub Kiwior,Poland,DEF,6.8,6.4
-6655,Nicolas N'Koulou,Cameroon,DEF,6.8,6.0
-4608,Niklas Süle,Germany,DEF,6.8,8.2
-13946,Pedro Miguel,Qatar,DEF,6.8,5.6
-13371,Bryan Oviedo,Costa Rica,DEF,6.8,7.6
 13049,Gonzalo Plata,Ecuador,MID,6.8,6.9
-8326,Teun Koopmeiners,Netherlands,MID,6.8,7.2
+13371,Bryan Oviedo,Costa Rica,DEF,6.8,7.7
+6655,Nicolas N'Koulou,Cameroon,DEF,6.8,6.1
+4608,Niklas Süle,Germany,DEF,6.8,8.3
+13946,Pedro Miguel,Qatar,DEF,6.8,5.6
+2106,Edson Alvarez,Mexico,MID,6.8,6.6
 118,Harry Maguire,England,DEF,6.8,6.9
-13222,Nahuel Molina,Argentina,DEF,6.8,6.6
+13222,Nahuel Molina,Argentina,DEF,6.8,6.7
 3880,Strahinja Pavlovic,Serbia,DEF,6.8,6.9
 9824,Montassar Talbi,Tunisia,DEF,6.8,6.7
 1926,Thiago Silva,Brazil,DEF,6.8,8.1
-649,Francisco Calvo,Costa Rica,DEF,6.8,5.8
-92,Andreas Christensen,Denmark,DEF,6.8,8.1
+649,Francisco Calvo,Costa Rica,DEF,6.8,5.9
+92,Andreas Christensen,Denmark,DEF,6.8,8.2
 5074,Bryan Mbeumo,Cameroon,FWD,6.8,7.1
-1950,Ferran Torres,Spain,FWD,6.7,7.1
-3903,Krépin Diatta,Senegal,FWD,6.7,7.4
+1950,Ferran Torres,Spain,FWD,6.8,7.1
+3903,Krépin Diatta,Senegal,FWD,6.8,7.4
+1931,Ethan Ampadu,Wales,MID,6.7,6.9
 1531,Lionel Messi,Argentina,FWD,6.7,6.4
 66,Toby Alderweireld,Belgium,DEF,6.7,6.4
-4174,Jean-Charles Castelletto,Cameroon,DEF,6.7,7.2
-13872,Collins Fai,Cameroon,DEF,6.7,6.7
-3455,Luis Chávez,Mexico,MID,6.7,7.0
-4868,David Raum,Germany,DEF,6.7,6.8
+13971,Ehsan Hajsafi,Iran,FWD,6.7,7.0
+8326,Teun Koopmeiners,Netherlands,MID,6.7,7.0
+4174,Jean-Charles Castelletto,Cameroon,DEF,6.7,7.3
+3455,Luis Chávez,Mexico,MID,6.7,7.1
+13872,Collins Fai,Cameroon,DEF,6.7,6.8
 13866,Selim Amallah,Morocco,MID,6.7,6.7
 4758,Ellyes Skhiri,Tunisia,MID,6.7,7.3
-8564,Pepe,Portugal,DEF,6.7,6.7
-3303,Jesús Gallardo,Mexico,DEF,6.7,7.0
+4868,David Raum,Germany,DEF,6.7,6.9
 47,Jordan Henderson,England,MID,6.7,6.6
-12561,Sergej Milinković-Savić,Serbia,FWD,6.7,7.0
-916,Walker Zimmerman,United States,DEF,6.7,5.9
 13815,Mathew Leckie,Australia,MID,6.7,7.2
+8564,Pepe,Portugal,DEF,6.7,6.8
+12561,Sergej Milinković-Savić,Serbia,FWD,6.7,7.0
+3303,Jesús Gallardo,Mexico,DEF,6.7,7.1
+916,Walker Zimmerman,United States,DEF,6.7,5.9
 13797,Shogo Taniguchi,Japan,DEF,6.7,6.4
-13975,Milad Mohammadi,Iran,DEF,6.7,7.1
-13994,Saud Abdulhamid,Saudi Arabia,DEF,6.6,7.8
+20,Ilkay Gündogan,Germany,MID,6.7,6.7
+13994,Saud Abdulhamid,Saudi Arabia,DEF,6.7,7.9
+13975,Milad Mohammadi,Iran,DEF,6.7,7.2
 13927,Guillermo Varela,Uruguay,DEF,6.6,6.8
 13820,Aziz Behich,Australia,DEF,6.6,6.4
-4669,Thomas Meunier,Belgium,DEF,6.6,5.7
-8330,Mario Pasalic,Croatia,MID,6.6,7.5
+8330,Mario Pasalic,Croatia,MID,6.6,7.6
+4669,Thomas Meunier,Belgium,DEF,6.6,5.8
 4712,Marcus Thuram,France,FWD,6.6,6.8
 3519,Michael Estrada,Ecuador,FWD,6.6,6.9
-3316,Joel Campbell,Costa Rica,FWD,6.6,6.0
 1684,Federico Valverde,Uruguay,MID,6.6,7.0
+3316,Joel Campbell,Costa Rica,FWD,6.6,6.0
 90,Antonio Rüdiger,Germany,DEF,6.6,8.4
-13798,Yuto Nagatomo,Japan,DEF,6.6,6.4
+13798,Yuto Nagatomo,Japan,DEF,6.6,6.5
 3965,Jonathan David,Canada,FWD,6.6,6.9
 13951,Homam Ahmed,Qatar,DEF,6.6,5.7
-4928,Wataru Endo,Japan,MID,6.5,6.5
-1938,Hakim Ziyech,Morocco,FWD,6.5,6.8
-163,Bukayo Saka,England,FWD,6.5,7.5
+4928,Wataru Endo,Japan,MID,6.6,6.6
+1938,Hakim Ziyech,Morocco,FWD,6.6,6.8
+163,Bukayo Saka,England,FWD,6.6,7.5
+13922,Woo-young Jung,South Korea,MID,6.6,6.1
 5098,Ko Itakura,Japan,DEF,6.5,6.2
-13788,Yeltsin Tejeda,Costa Rica,MID,6.5,6.3
-12222,Majid Hosseini,Iran,DEF,6.5,6.9
+13788,Yeltsin Tejeda,Costa Rica,MID,6.5,6.4
+12222,Majid Hosseini,Iran,DEF,6.5,7.0
 8138,Lautaro Martinez,Argentina,FWD,6.5,6.4
 13858,Josip Juranovic,Croatia,DEF,6.5,7.3
-16,Kyle Walker,England,DEF,6.5,8.2
 453,Alexis Mac Allister,Argentina,MID,6.5,6.7
-11790,Steven Vitoria,Canada,DEF,6.5,8.2
-8342,Memphis Depay,Netherlands,FWD,6.5,7.1
+16,Kyle Walker,England,DEF,6.5,8.3
+11790,Steven Vitoria,Canada,DEF,6.5,8.3
 133,Bruno Fernandes,Portugal,FWD,6.5,6.6
+8342,Memphis Depay,Netherlands,FWD,6.5,7.2
 9,Aymeric Laporte,Spain,DEF,6.5,7.2
-13912,Jin-su Kim,South Korea,DEF,6.4,5.8
+13912,Jin-su Kim,South Korea,DEF,6.5,5.8
 57,Xherdan Shaqiri,Switzerland,FWD,6.4,6.8
-9178,Marcos Acuña,Argentina,DEF,6.4,6.2
 8257,Harry Souttar,Australia,DEF,6.4,6.7
-17,João Cancelo,Portugal,DEF,6.4,5.9
-1675,Raphael Varane,France,DEF,6.4,6.6
-286,Chris Mepham,Wales,DEF,6.4,6.9
+9178,Marcos Acuña,Argentina,DEF,6.4,6.2
+17,João Cancelo,Portugal,DEF,6.4,6.0
 4611,Alphonso Davies,Canada,DEF,6.4,6.7
-4677,Jude Bellingham,England,MID,6.4,6.4
-8050,Alex Sandro,Brazil,DEF,6.4,6.6
+4677,Jude Bellingham,England,MID,6.4,6.5
+1675,Raphael Varane,France,DEF,6.4,6.7
+286,Chris Mepham,Wales,DEF,6.4,7.0
 13860,Marko Livaja,Croatia,FWD,6.4,6.4
+8050,Alex Sandro,Brazil,DEF,6.4,6.6
 67,Jan Vertonghen,Belgium,DEF,6.4,6.7
 13819,Mitchell Duke,Australia,FWD,6.4,6.0
-1910,Mohammed Salisu,Ghana,DEF,6.4,6.2
-8854,Jackson Irvine,Australia,FWD,6.4,6.7
+8854,Jackson Irvine,Australia,FWD,6.4,6.8
+1910,Mohammed Salisu,Ghana,DEF,6.4,6.3
 5097,Ibrahima Konaté,France,DEF,6.4,7.4
 589,Neco Williams,Wales,DEF,6.4,6.7
-7584,Rodrigo Bentancur,Uruguay,MID,6.4,6.5
+7584,Rodrigo Bentancur,Uruguay,MID,6.4,6.6
 2095,Daichi Kamada,Japan,FWD,6.4,6.4
-3352,Jorge Sánchez,Mexico,DEF,6.4,8.3
-1377,Kieran Trippier,England,DEF,6.4,6.4
+3352,Jorge Sánchez,Mexico,DEF,6.4,8.4
+1377,Kieran Trippier,England,DEF,6.4,6.5
 13044,Jawad El Yamiq,Morocco,DEF,6.4,7.0
-8136,Ivan Perisic,Croatia,FWD,6.3,7.2
-13954,Abdulaziz Hatem,Qatar,MID,6.3,7.5
-4674,Axel Witsel,Belgium,MID,6.3,5.6
-668,Przemyslaw Frankowski,Poland,MID,6.3,7.6
-13911,Young-gwon Kim,South Korea,DEF,6.3,7.0
+13954,Abdulaziz Hatem,Qatar,MID,6.4,7.6
+8136,Ivan Perisic,Croatia,FWD,6.3,6.9
+668,Przemyslaw Frankowski,Poland,MID,6.3,7.7
+13911,Young-gwon Kim,South Korea,DEF,6.3,7.1
 11960,Enner Valencia,Ecuador,FWD,6.3,6.9
 4626,Eric Maxim Choupo-Moting,Cameroon,FWD,6.3,6.5
-8341,Gavi,Spain,MID,6.3,6.4
+8341,Gavi,Spain,MID,6.3,6.5
+4674,Axel Witsel,Belgium,MID,6.3,5.3
 3301,Héctor Moreno,Mexico,DEF,6.2,6.4
-8099,Rasmus Kristensen,Denmark,DEF,6.2,6.5
+8099,Rasmus Kristensen,Denmark,DEF,6.2,6.6
 127,Diogo Dalot,Portugal,DEF,6.2,6.9
 8324,Joakim Maehle,Denmark,DEF,6.2,6.2
 2073,Joachim Andersen,Denmark,DEF,6.2,7.4
-8133,Matias Vecino,Uruguay,MID,6.2,6.5
-13850,Grzegorz Krychowiak,Poland,MID,6.2,7.0
 13960,Hasan Al-Haydos,Qatar,MID,6.2,6.8
-1971,Tim Ream,United States,DEF,6.2,7.2
-14040,Andre Ayew,Ghana,FWD,6.2,5.7
-14010,Firas Al-Buraikan,Saudi Arabia,MID,6.1,7.0
+14040,Andre Ayew,Ghana,FWD,6.2,5.8
+1971,Tim Ream,United States,DEF,6.2,7.3
+14010,Firas Al-Buraikan,Saudi Arabia,MID,6.2,7.1
 1393,Joao Felix,Portugal,FWD,6.1,7.4
-8034,Steven Berghuis,Netherlands,MID,6.1,6.9
-2083,Joe Rodon,Wales,DEF,6.1,8.6
-13906,Andrija Zivkovic,Serbia,DEF,6.1,6.3
+8034,Steven Berghuis,Netherlands,MID,6.1,7.0
+13850,Grzegorz Krychowiak,Poland,MID,6.1,6.9
+2083,Joe Rodon,Wales,DEF,6.1,8.7
 8555,Otavio,Portugal,MID,6.1,6.6
+13906,Andrija Zivkovic,Serbia,DEF,6.1,6.4
 8009,Darwin Nunez,Uruguay,FWD,6.1,6.5
-7419,Krystian Bielik,Poland,MID,6.1,7.1
+7419,Krystian Bielik,Poland,MID,6.1,7.2
 13961,Akram Afif,Qatar,FWD,6.1,6.0
+4324,Azzedine Ounahi,Morocco,MID,6.1,6.7
 113,Olivier Giroud,France,FWD,6.1,6.1
-4324,Azzedine Ounahi,Morocco,MID,6.1,6.6
 4926,Borna Sosa,Croatia,DEF,6.1,6.3
-1810,Youssef En-Nesyri,Morocco,FWD,6.0,6.3
+8133,Matias Vecino,Uruguay,MID,6.1,5.9
 5038,Jae-sung Lee,South Korea,MID,6.0,6.7
-8025,Nicolas Tagliafico,Argentina,DEF,6.0,7.3
+1810,Youssef En-Nesyri,Morocco,FWD,6.0,6.4
 8062,Aaron Ramsey,Wales,MID,6.0,6.3
-4623,Serge Gnabry,Germany,FWD,6.0,7.4
-8026,Daley Blind,Netherlands,DEF,6.0,5.6
-1257,In-beom Hwang,South Korea,MID,6.0,6.8
+8025,Nicolas Tagliafico,Argentina,DEF,6.0,7.3
+4623,Serge Gnabry,Germany,FWD,6.0,7.5
+1257,In-beom Hwang,South Korea,MID,6.0,6.9
 9598,Ali Abdi,Tunisia,DEF,6.0,5.6
+8026,Daley Blind,Netherlands,DEF,6.0,5.6
 105,Mason Mount,England,MID,5.9,6.5
 2094,Junya Ito,Japan,DEF,5.9,6.8
-4732,Djibril Sow,Switzerland,MID,5.9,6.3
-11856,Enzo Fernandez,Argentina,MID,5.9,7.2
+4732,Djibril Sow,Switzerland,MID,5.9,6.4
+11856,Enzo Fernandez,Argentina,MID,5.9,7.3
 11094,Cody Gakpo,Netherlands,FWD,5.8,6.9
 8037,Dusan Tadić,Serbia,FWD,5.8,6.4
 13947,Ismaeel Mohammed,Qatar,DEF,5.8,4.5
 1,Harry Kane,England,FWD,5.7,5.9
 1380,Thomas Partey,Ghana,MID,5.7,6.9
-13977,Morteza Pouraliganji,Iran,DEF,5.7,7.0
-8583,Theo Hernandez,France,DEF,5.7,6.8
-3865,Neymar,Brazil,MID,5.7,6.2
-4883,Andrej Kramaric,Croatia,FWD,5.6,6.9
-1513,Jordi Alba,Spain,DEF,5.6,7.4
-27,Bernardo Silva,Portugal,MID,5.6,7.0
+13977,Morteza Pouraliganji,Iran,DEF,5.7,7.1
+3865,Neymar,Brazil,MID,5.7,6.3
+8583,Theo Hernandez,France,DEF,5.7,6.9
+4883,Andrej Kramaric,Croatia,FWD,5.6,7.0
+27,Bernardo Silva,Portugal,MID,5.6,7.1
+1513,Jordi Alba,Spain,DEF,5.6,7.5
 3858,Idrissa Gueye,Senegal,MID,5.6,7.1
-14022,Aissa Laidouni,Tunisia,MID,5.5,6.6
+14022,Aissa Laidouni,Tunisia,MID,5.5,6.7
 6020,Cristiano Ronaldo,Portugal,FWD,5.5,6.8
 7966,Kieffer Moore,Wales,FWD,5.5,6.8
 7988,Boulaye Dia,Senegal,FWD,5.5,7.4
 8134,Denzel Dumfries,Netherlands,DEF,5.4,5.1
 12514,Piotr Zielinski,Poland,MID,5.3,6.8
 8033,Davy Klaassen,Netherlands,MID,5.2,7.0
-963,Tajon Buchanan,Canada,FWD,4.9,7.2
+963,Tajon Buchanan,Canada,FWD,4.9,7.3
 8561,Mehdi Taremi,Iran,FWD,4.8,6.6
-1977,André Zambo Anguissa,Cameroon,MID,4.5,6.2
+1977,André Zambo Anguissa,Cameroon,MID,4.5,6.3
