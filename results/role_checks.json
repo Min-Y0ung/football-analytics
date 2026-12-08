@@ -1,0 +1,117 @@
+{
+  "who_presses": {
+    "CB": {
+      "presses": 2933,
+      "per90_outside_own_third": 3.3816664155838074,
+      "share_in_own_third_or_box": 0.6133651551312649,
+      "regain_rate": 0.5301738833958405,
+      "credit_rows_as_teammate": 45462,
+      "zero_credit_share": 0.5541991113457393
+    },
+    "FB": {
+      "presses": 4846,
+      "per90_outside_own_third": 8.254778698292078,
+      "share_in_own_third_or_box": 0.5202228642179116,
+      "regain_rate": 0.40280643829962853,
+      "credit_rows_as_teammate": 37020,
+      "zero_credit_share": 0.6076175040518639
+    },
+    "FWD": {
+      "presses": 10173,
+      "per90_outside_own_third": 20.90204562600146,
+      "share_in_own_third_or_box": 0.19443625282610832,
+      "regain_rate": 0.25125331760542613
+    },
+    "MID": {
+      "presses": 12950,
+      "per90_outside_own_third": 19.057938580272268,
+      "share_in_own_third_or_box": 0.3246332046332046,
+      "regain_rate": 0.3298841698841699
+    }
+  },
+  "shapley_by_role": {
+    "unit": "1/10,000 goals per frame",
+    "by_group": {
+      "CB": {
+        "frames": 498562,
+        "single": 2.4623596128141263,
+        "shapley": 2.622851831865284,
+        "ratio": 1.0651782210104308
+      },
+      "FB": {
+        "frames": 415688,
+        "single": 2.1706151822757773,
+        "shapley": 2.13798387807271,
+        "ratio": 0.9849667944509376
+      },
+      "FWD": {
+        "frames": 568256,
+        "single": 0.34658299277708926,
+        "shapley": 0.24508475012460768,
+        "ratio": 0.7071459224262575
+      },
+      "MID": {
+        "frames": 676445,
+        "single": 0.908672923785849,
+        "shapley": 0.6158350774209547,
+        "ratio": 0.67773019455138
+      }
+    },
+    "centre_backs_by_zone": {
+      "own box area": {
+        "single": 9.02397720330213,
+        "shapley": 11.031757922229119,
+        "ratio": 1.2224939928031162
+      },
+      "own third": {
+        "single": 5.926665434424576,
+        "shapley": 6.346401169246465,
+        "ratio": 1.0708215672819805
+      },
+      "own half": {
+        "single": 2.5466016330996233,
+        "shapley": 2.402057583898221,
+        "ratio": 0.9432404160420377
+      },
+      "opp half": {
+        "single": 0.9005531930354757,
+        "shapley": 0.8134333205617227,
+        "ratio": 0.9032596040439324
+      },
+      "opp third": {
+        "single": 0.20051222528494375,
+        "shapley": 0.1734338186932823,
+        "ratio": 0.8649538373374448
+      },
+      "opp box area": {
+        "single": -0.017553109108919385,
+        "shapley": -0.0393043890707075,
+        "ratio": 2.2391696437832476
+      }
+    }
+  },
+  "reliability_sample": {
+    "players": 125,
+    "mean_matches": 4.728,
+    "mean_matches_used": 4.432,
+    "season_projection_34": {
+      "press": 0.8084473495758296,
+      "pos_shap": 0.8826286394955891
+    },
+    "note": "Spearman-Brown projection; assumes the same per-match noise and stable ability"
+  },
+  "ratings_by_line": {
+    "DEF": {
+      "players": 144,
+      "rho_press_positioning": 0.2607021932599935
+    },
+    "FWD": {
+      "players": 79,
+      "rho_press_positioning": 0.01795264975948044
+    },
+    "MID": {
+      "players": 91,
+      "rho_press_positioning": 0.001209741346626114
+    }
+  }
+}

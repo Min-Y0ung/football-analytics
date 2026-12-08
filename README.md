@@ -2,7 +2,7 @@
 
 **Off-ball defending from tracking data: press quality and defensive positioning**
 
-> 트래킹 데이터로 공을 갖지 않은 수비수의 기여를 평가하는 연구 (고려대학교 세종캠퍼스 S-CURT 2026-2). exPress의 압박 탈환 모델(xP)과 Spearman(2018)의 OBSO를 바탕으로, **압박의 질**과 **수비 위치 선정**을 선수별 점수 두 개로 따로 매긴다.
+> 트래킹 데이터로 공을 갖지 않은 수비수의 기여를 평가하는 개인 연구 프로젝트. exPress의 압박 탈환 모델(xP)과 Spearman(2018)의 OBSO를 바탕으로, **압박의 질**과 **수비 위치 선정**을 선수별 점수 두 개로 따로 매긴다.
 
 ## 개요
 
@@ -65,6 +65,7 @@ PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치�
 | 10 | `10_evaluate.py` | 경기 간 신뢰도, 섀플리 vs 한 명씩, 위험도의 슈팅 예측 | `results/eval.json` |
 | 11 | `11_ratings.py` | 경험적 베이즈 축소 후 10점 평점 두 개 | `results/ratings/` |
 | 12 | `12_team_validation.py` | 팀 점수가 다른 경기의 허용 xG를 예측하는지 | `results/team_validation.json` |
+| 13 | `13_role_checks.py` | 포지션별 점검: 누가 압박하나, 섀플리가 어디서 달라지나, 신뢰도 표본, 라인별 두 점수 상관 | `results/role_checks.json` |
 
 ### 결과
 
@@ -85,8 +86,8 @@ PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치�
 
 | | 압박의 질 | 수비 위치 선정 |
 |---|---|---|
-| 경기 간 신뢰도 (Spearman-Brown, 4경기 이상 선수) | 0.36 [0.21, 0.49] | **0.50** [0.36, 0.61] (한 명씩 0.39, 섀플리 우위 +0.10 [0.03, 0.19], 199/200 분할) |
-| 가치 모델의 예측력 | xP AUC 0.614 | 위험도 → 10초 안 상대 슈팅 AUC **0.81** (구역 안 0.55–0.68) |
+| 경기 간 신뢰도 (Spearman-Brown, 4경기 이상 뛴 125명) | 0.36 [0.21, 0.49] | **0.50** [0.36, 0.61] (한 명씩 0.39, 섀플리 우위 +0.10 [0.03, 0.19], 199/200 분할) |
+| 가치 모델의 예측력 | xP AUC 0.601 (점수에 쓴 base_t; 가장 높은 모델 0.614) | 위험도 → 10초 안 상대 슈팅 AUC **0.81** (구역 안 0.55–0.68) |
 | 팀 단위 외부 검증 (다른 경기 허용 xG와의 ρ) | −0.08, 관계 없음 | 위험도 +0.31 [0.10, 0.46]; 선수 점수 합 −0.15 [−0.30, 0.03] |
 | 평가 선수 (180분 이상) | 317명 | 314명 |
 
@@ -95,6 +96,12 @@ PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치�
 **팀 단위 외부 검증.** 한 팀의 한 경기를 빼고, 그 팀의 다른 경기 평균으로 빠진 경기의 허용 xG를 예측했다(128 팀-경기).
 - OBSO 위험도는 과거 허용 xG(0.24)보다 잘 맞히고, 그걸 통제해도 +0.20 [0.07, 0.34]이 남는다. 수비 OBSO가 실제 결과와 연결된다는 근거다.
 - 선수 점수를 팀으로 합친 값은 방향은 맞지만 유의하지 않다. 고스트가 "그 팀 대형 안의 평범한 위치"라서 팀 전체의 수비 수준은 고스트에 흡수되고, 점수는 팀 안에서의 배치 차이만 잰다.
+
+**포지션별 점검** (`13_role_checks.py`)
+- **센터백은 거의 압박하지 않는다.** 우리 1/3 밖 압박이 90분당 센터백 3.4회, 풀백 8.3회, 미드필더 19.1회, 공격수 20.9회다. 센터백 압박의 61%는 우리 1/3이나 박스 안이다. 압박 점수는 압박한 선수가 아니라 옆 동료를 평가하므로, 센터백도 뒤를 받치는 동료로 기여 행을 받는다(45,462행, 기여 0 비율 55%; 풀백 37,020행, 61%).
+- **섀플리는 주로 박스 안에서 값을 바꾼다.** 센터백의 장면당 기여는 공이 우리 박스에 있을 때 한 명씩 9.0 → 섀플리 11.0(+22%), 우리 1/3에서 +7%, 하프라인 근처에서는 거의 같다(단위 1/10,000골). 두 센터백이 골문 앞 같은 칸들을 함께 막을 때 한 명씩 옮기면 둘 다 0이 되던 몫이 나뉜다. 미드필더와 공격수는 섀플리 쪽이 약 30% 낮다.
+- **신뢰도 표본.** 45분 이상 4경기 이상 뛴 125명, 평균 4.7경기(짝수로 나누면 4.4경기)다. 같은 경기당 잡음을 가정한 Spearman-Brown 추정으로 리그 한 시즌(34경기)이면 압박 0.81, 위치 0.88이다. 실제 확인은 향후 과제다.
+- **라인 안에서 두 평점의 상관.** 수비 0.26, 미드 0.00, 공격 0.02다. 미드필더도 두 능력을 함께 갖는 경우가 드물다(키미히 8.0 / 7.5는 예외).
 
 **평점 상위 5명** (평균 6.8, 표준편차 0.6은 임시 척도)
 
@@ -131,7 +138,7 @@ PFF 트래킹은 중계 영상에서 뽑은 것이라 화면 밖 선수 위치�
 ```
 src/opress/      라이브러리: 데이터 로더(pff, dfl, sb360), 압박 감지(press), 피처(features, context),
                  xP 모델(model), 고스트(ghosts, marking), 수비 OBSO(obso), 구역·xG(zones), 점수(scores)
-scripts/         01–12 파이프라인 단계
+scripts/         01–13 파이프라인 단계
 tests/           합성 데이터 테스트 (다운로드 없이 실행)
 results/         요약 결과 (json, 평점 csv). 중간 산출물(pkl)은 버전 관리하지 않음
 trajectory/      1단계(중간보고까지): Metrica 데이터, ST-GNN(GCN + TCN) 궤적 예측
@@ -158,6 +165,7 @@ python scripts/09_positioning_score.py     # 가장 오래 걸린다 (64경기 �
 python scripts/10_evaluate.py
 python scripts/11_ratings.py
 python scripts/12_team_validation.py
+python scripts/13_role_checks.py
 pytest
 ```
 
@@ -177,6 +185,6 @@ Two separate player scores for off-ball defending, computed on the 64 PFF FC Wor
 - **Press quality.** For each tracking-detected press, every off-ball teammate is moved to a *ghost* position (where a player in that role ordinarily stands given team shape and ball), and the drop in xP (probability of regaining the ball within 5 s, the exPress label) is the player's credit, weighted by the goal value of a regain in that zone. xP is a gradient-boosting model trained on StatsBomb 360 (Euro 2020/2024, Leverkusen 23/24), tested on the 360 World Cup 2022 set (AUC 0.601 for the model used, 0.614 best) and on 12,037 analyst-tagged presses placed on PFF tracking (0.623 best). A "6-second rule" context feature (time since the pressing team lost the ball) adds a small but significant +0.005 AUC.
 - **Defensive positioning.** Spearman's OBSO turned around: every second of the opponent's possession, danger = sum over the pitch of where the ball goes next × attacking pitch control × location xG. A defender's credit is his Shapley share of the danger increase when defenders are moved to their ghosts. Danger predicts an opponent shot within 10 s with AUC 0.81.
 
-Both scores are adjusted by line × zone means and reported as two separate 10-point ratings (empirical-Bayes shrinkage); they are never combined. The press score counts only presses made before the opponent reaches the defending team's third (20,400 of 30,902). Cross-match reliability is 0.36 (press) and 0.50 (positioning; 0.39 with one-at-a-time credit). Lines follow the roster, except that a player who stood in the back line in that half counts as a defender. In a leave-one-match-out team check, a team's mean OBSO danger predicts the xG it concedes in another match (ρ 0.31, still 0.20 after controlling for past xG conceded); summed player credits point the right way but are not significant, because the ghost already absorbs the team's overall shape. PFF analyst grades are not used for validation: they grade the whole match, not pressing or positioning.
+Both scores are adjusted by line × zone means and reported as two separate 10-point ratings (empirical-Bayes shrinkage); they are never combined. The press score counts only presses made before the opponent reaches the defending team's third (20,400 of 30,902). Cross-match reliability is 0.36 (press) and 0.50 (positioning; 0.39 with one-at-a-time credit). Lines follow the roster, except that a player who stood in the back line in that half counts as a defender. In a leave-one-match-out team check, a team's mean OBSO danger predicts the xG it concedes in another match (ρ 0.31, still 0.20 after controlling for past xG conceded); summed player credits point the right way but are not significant, because the ghost already absorbs the team's overall shape. PFF analyst grades are not used for validation: they grade the whole match, not pressing or positioning. Role checks (step 13): centre-backs press 3.4 times per 90 outside their own third (forwards 20.9), so the press score credits them as cover rather than as pressers; Shapley changes centre-back credit mainly when the ball is in their own box (+22%), where two centre-backs cover the same cells; reliability uses the 125 players with four or more matches of 45+ minutes.
 
 `trajectory/` holds the first phase of the project (ST-GNN trajectory prediction on Metrica data, reported at the midterm).
