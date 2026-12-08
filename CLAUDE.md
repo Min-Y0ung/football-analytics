@@ -1,11 +1,10 @@
 # CLAUDE.md
 
-Research code for an undergraduate project (S-CURT, Korea University Sejong, 2026-09-23 ~ 2026-12-18):
-off-ball defending scores from tracking data, built on exPress (xP, pressing) and OBSO
+Personal research project: off-ball defending scores from tracking data, built on exPress (xP, pressing) and OBSO
 (Spearman 2018). Reply to the owner in Korean.
 
 ## Layout
-- `src/opress/`, `scripts/01_*.py` ... `12_*.py`: the current project (see README for the step table).
+- `src/opress/`, `scripts/01_*.py` ... `13_*.py`: the current project (see README for the step table).
 - `trajectory/`: the first phase (ST-GNN trajectory prediction on Metrica). Self-contained, own README
   and pyproject; run its commands from inside `trajectory/`.
 
